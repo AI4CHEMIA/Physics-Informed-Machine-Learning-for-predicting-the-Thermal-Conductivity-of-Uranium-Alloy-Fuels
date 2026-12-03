@@ -1,4 +1,4 @@
-# Physics-informed machine learning of the thermal conductivity of uranium alloy fuels
+# Physics-informed machine learning for predicting the thermal conductivity of uranium alloy fuels
 
 Code, data and manuscript source for
 
