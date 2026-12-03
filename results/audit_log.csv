@@ -1,0 +1,132 @@
+row_id,action,field,old,new,reason
+118,fix_phase_fraction,ph_aU,0.64274,0.664274,phase fractions summed to 0.9785; alpha-U deviates most from neighbouring-T interpolation (digit/decimal typo) -> set to 1 - sum(others)
+153,fix_phase_fraction,ph_aZr,0.62827,0.61827,phase fractions summed to 1.0100; alpha-Zr deviates most from neighbouring-T interpolation (digit/decimal typo) -> set to 1 - sum(others)
+167,fix_phase_fraction,ph_delta,0.085117,0.058117,phase fractions summed to 1.0270; delta (UZr2) deviates most from neighbouring-T interpolation (digit/decimal typo) -> set to 1 - sum(others)
+179,fix_phase_fraction,ph_delta,0.47177,0.047177,phase fractions summed to 1.4246; delta (UZr2) deviates most from neighbouring-T interpolation (digit/decimal typo) -> set to 1 - sum(others)
+-1,renormalise_phases,all,4 rows,sum=1,round-off (|sum-1|<=0.005)
+789,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=100.0","Mo=100.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+790,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=100.0","Mo=100.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+791,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=100.0","Mo=100.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+792,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=100.0","Mo=100.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+793,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=100.0","Mo=100.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+794,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=100.0","Mo=100.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+795,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=100.0","Mo=100.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+796,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=100.0","Mo=100.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+797,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=100.0","Mo=100.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+798,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=100.0","Mo=100.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+799,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=100.0","Mo=100.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+800,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=100.0","Mo=100.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+801,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=100.0","Mo=100.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+802,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=100.0","Mo=100.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+777,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=90.0","Mo=90.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+778,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=90.0","Mo=90.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+779,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=90.0","Mo=90.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+780,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=90.0","Mo=90.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+781,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=90.0","Mo=90.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+782,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=90.0","Mo=90.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+783,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=90.0","Mo=90.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+784,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=90.0","Mo=90.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+785,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=90.0","Mo=90.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+786,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=90.0","Mo=90.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+787,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=90.0","Mo=90.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+788,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=90.0","Mo=90.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+765,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=80.0","Mo=80.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+766,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=80.0","Mo=80.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+767,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=80.0","Mo=80.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+768,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=80.0","Mo=80.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+769,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=80.0","Mo=80.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+770,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=80.0","Mo=80.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+771,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=80.0","Mo=80.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+772,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=80.0","Mo=80.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+773,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=80.0","Mo=80.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+774,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=80.0","Mo=80.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+775,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=80.0","Mo=80.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+776,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=80.0","Mo=80.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+753,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=70.0","Mo=70.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+754,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=70.0","Mo=70.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+755,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=70.0","Mo=70.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+756,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=70.0","Mo=70.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+757,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=70.0","Mo=70.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+758,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=70.0","Mo=70.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+759,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=70.0","Mo=70.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+760,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=70.0","Mo=70.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+761,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=70.0","Mo=70.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+762,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=70.0","Mo=70.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+763,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=70.0","Mo=70.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+764,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=70.0","Mo=70.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+741,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=60.0","Mo=60.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+742,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=60.0","Mo=60.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+743,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=60.0","Mo=60.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+744,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=60.0","Mo=60.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+745,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=60.0","Mo=60.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+746,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=60.0","Mo=60.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+747,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=60.0","Mo=60.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+748,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=60.0","Mo=60.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+749,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=60.0","Mo=60.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+750,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=60.0","Mo=60.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+751,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=60.0","Mo=60.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+752,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=60.0","Mo=60.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+729,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=50.0","Mo=50.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+730,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=50.0","Mo=50.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+731,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=50.0","Mo=50.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+732,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=50.0","Mo=50.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+733,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=50.0","Mo=50.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+734,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=50.0","Mo=50.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+735,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=50.0","Mo=50.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+736,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=50.0","Mo=50.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+737,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=50.0","Mo=50.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+738,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=50.0","Mo=50.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+739,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=50.0","Mo=50.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+740,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=50.0","Mo=50.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+717,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=40.0","Mo=40.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+718,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=40.0","Mo=40.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+719,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=40.0","Mo=40.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+720,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=40.0","Mo=40.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+721,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=40.0","Mo=40.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+722,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=40.0","Mo=40.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+723,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=40.0","Mo=40.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+724,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=40.0","Mo=40.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+725,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=40.0","Mo=40.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+726,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=40.0","Mo=40.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+727,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=40.0","Mo=40.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+728,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=40.0","Mo=40.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+706,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=30.0","Mo=30.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+707,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=30.0","Mo=30.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+708,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=30.0","Mo=30.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+709,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=30.0","Mo=30.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+710,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=30.0","Mo=30.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+711,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=30.0","Mo=30.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+712,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=30.0","Mo=30.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+713,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=30.0","Mo=30.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+714,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=30.0","Mo=30.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+715,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=30.0","Mo=30.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+716,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=30.0","Mo=30.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+695,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=20.0","Mo=20.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+696,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=20.0","Mo=20.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+697,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=20.0","Mo=20.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+698,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=20.0","Mo=20.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+699,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=20.0","Mo=20.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+700,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=20.0","Mo=20.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+701,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=20.0","Mo=20.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+702,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=20.0","Mo=20.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+703,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=20.0","Mo=20.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+704,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=20.0","Mo=20.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+705,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=20.0","Mo=20.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+684,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=10.0","Mo=10.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+685,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=10.0","Mo=10.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+686,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=10.0","Mo=10.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+687,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=10.0","Mo=10.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+688,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=10.0","Mo=10.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+689,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=10.0","Mo=10.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+690,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=10.0","Mo=10.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+691,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=10.0","Mo=10.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+692,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=10.0","Mo=10.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+693,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=10.0","Mo=10.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+694,swap_Mo_Nb,Mo<->Nb,"Mo=0.0,Nb=10.0","Mo=10.0,Nb=0.0",calculated block labelled U-Nb is U-Mo: contains gamma'(U2Mo) and/or matches U-Mo/Mo experiments
+417,drop,ph_aZr,1.0,,alpha-Zr phase reported for an alloy without ['Zr'] (impossible constitution)
+417,drop,T,1700.0,,pure U at T=1700.0 K is above its melting point (1405.3 K): liquid
+789,drop,k,236.0,,calculated value deviates +76% from experiment for the same composition/T (k_exp=134.0); experiment takes precedence (tol=25%)
+790,drop,k,188.0,,calculated value deviates +45% from experiment for the same composition/T (k_exp=130.0); experiment takes precedence (tol=25%)
+791,drop,k,159.0,,calculated value deviates +26% from experiment for the same composition/T (k_exp=126.0); experiment takes precedence (tol=25%)
+355,drop,k,30.1,,intra-series outlier: -50% vs leave-one-out Wiedemann-Franz/Matthiessen fit (k_fit=60.0); -50% vs adjacent temperatures (likely transcription typo)
+131,drop,k,152.0,,intra-series outlier: +840% vs leave-one-out Wiedemann-Franz/Matthiessen fit (k_fit=16.2); +879% vs adjacent temperatures (likely transcription typo)

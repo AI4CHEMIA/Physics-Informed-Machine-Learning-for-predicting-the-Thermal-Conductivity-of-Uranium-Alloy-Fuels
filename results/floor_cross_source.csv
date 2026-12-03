@@ -1,0 +1,19 @@
+alloy,source_a,fid_a,source_b,fid_b,n,T_lo,T_hi,offset_pct,sd_pct
+Zr 0.0/0.0/0.0/100.0/0.0,A combined ab-initio and empirical model for thermal conduct,calc,Thermal Conductivity of the Elements,exp,6,1200.0,1700.0,-2.2172900708840855,5.513466218341824
+Nb 0.0/0.0/100.0/0.0/0.0,A combined ab-initio and empirical model for thermal conduct,calc,Thermal Conductivity of the Elements,exp,14,400.0,1700.0,-5.723454069351946,4.143917625205902
+Mo 0.0/100.0/0.0/0.0/0.0,A combined ab-initio and empirical model for thermal conduct,calc,Thermal Conductivity of the Elements,exp,11,700.0,1700.0,-0.0758931150997455,5.140797072420004
+U-Nb 10.0/0.0/90.0/0.0/0.0,A combined ab-initio and empirical model for thermal conduct,calc,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in",exp,8,400.0,1100.0,-0.008937210805443074,0.6999259616791095
+U 100.0/0.0/0.0/0.0/0.0,A combined ab-initio and empirical model for thermal conduct,calc,Metals: Electronic Transport Phenomena · Thermal Conductivit,exp,4,500.0,800.0,6.383990809556773,1.567559031113862
+U 100.0/0.0/0.0/0.0/0.0,A combined ab-initio and empirical model for thermal conduct,calc,Thermal Conductivity of the Elements,exp,2,1100.0,1200.0,-0.3250282301546559,0.3250282301546559
+U-Zr 60.0/0.0/0.0/40.0/0.0,A combined ab-initio and empirical model for thermal conduct,calc,Metals: Electronic Transport Phenomena · Thermal Conductivit,exp,9,400.0,1200.0,-0.7562691803705995,2.940813450013514
+U-Zr 60.0/0.0/0.0/40.0/0.0,A combined ab-initio and empirical model for thermal conduct,calc,Thermophysical Properties of Matter - The TPRC Data Series. ,exp,4,900.0,1200.0,-2.8060097661528616,2.0211838220886644
+U-Mo 80.0/20.0/0.0/0.0/0.0,A combined ab-initio and empirical model for thermal conduct,calc,Heat capacity measurements of U0.80Zr0.20 and U0.80Mo0.20 al,exp,6,400.0,900.0,-4.618738433502148,5.130793018167648
+U-Mo 80.0/20.0/0.0/0.0/0.0,A combined ab-initio and empirical model for thermal conduct,calc,"Konobeevsky, S.T.,“Some Physical Properties of Uranium, Plut",exp,5,400.0,800.0,-24.188713956229872,6.693285589000706
+U-Mo 79.9/20.1/0.0/0.0/0.0,Heat capacity measurements of U0.80Zr0.20 and U0.80Mo0.20 al,exp,"Konobeevsky, S.T.,“Some Physical Properties of Uranium, Plut",exp,5,373.0,773.0,-16.955466414275495,11.634808835034509
+U-Mo 78.4/21.6/0.0/0.0/0.0,"Klein, J.L., “Uranium and It’s Alloys,” in Nuclear Reactor F",exp,Thermal Properties of Uranium-Molybdenum alloys: Phase decom,exp,3,873.0,1073.0,-11.263764173698165,1.338024643729515
+U-Zr 60.5/0.0/0.0/39.5/0.0,Metals: Electronic Transport Phenomena · Thermal Conductivit,exp,Thermophysical Properties of Matter - The TPRC Data Series. ,exp,4,873.0,1173.0,-0.6656270868471093,1.2281381290547813
+U-Zr 87.9/0.0/0.0/12.1/0.0,Metals: Electronic Transport Phenomena · Thermal Conductivit,exp,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS,exp,7,293.0,873.0,-0.5887388573954448,1.4718422633585815
+U-Zr 87.9/0.0/0.0/12.1/0.0,Metals: Electronic Transport Phenomena · Thermal Conductivit,exp,Thermophysical Properties of Matter - The TPRC Data Series. ,exp,2,1073.0,1173.0,0.010613862807695718,0.010613862807695718
+U-Zr 96.2/0.0/0.0/3.8/0.0,Metals: Electronic Transport Phenomena · Thermal Conductivit,exp,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS,exp,7,293.0,873.0,-0.7035730344183414,0.7859536829725917
+U-Zr 96.2/0.0/0.0/3.8/0.0,Metals: Electronic Transport Phenomena · Thermal Conductivit,exp,Thermophysical Properties of Matter - The TPRC Data Series. ,exp,1,1073.0,1073.0,0.0,0.0
+U-Mo 89.0/11.0/0.0/0.0/0.0,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in",exp,"Y. S. Touloukian, R.W. Powell, C.Y. Ho and P.G. Klemens, The",exp,3,395.2,526.2,-5.504319202007402,1.9734627764625694

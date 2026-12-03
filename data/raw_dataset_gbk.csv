@@ -1,0 +1,802 @@
+T(K),U(at.%),Mo(at.%),Nb(at.%),Zr(at.%),Pu(at.%),BCC(Phase fraction),汐-U(Phase fraction),汕(Phase fraction),汛(Phase fraction),污-Mo(Phase fraction),污'(Phase fraction),汐-Zr(Phase fraction),考-Pu(Phase fraction),k(W/mK),Data type,References
+80,0,5.1,94.9,0,0,1,0,0,0,0,0,0,0,33.25,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+100,0,5.1,94.9,0,0,1,0,0,0,0,0,0,0,35.42,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+120,0,5.1,94.9,0,0,1,0,0,0,0,0,0,0,37.33,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+140,0,5.1,94.9,0,0,1,0,0,0,0,0,0,0,39.04,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+160,0,5.1,94.9,0,0,1,0,0,0,0,0,0,0,40.55,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+180,0,5.1,94.9,0,0,1,0,0,0,0,0,0,0,41.88,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+200,0,5.1,94.9,0,0,1,0,0,0,0,0,0,0,43.02,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+220,0,5.1,94.9,0,0,1,0,0,0,0,0,0,0,44.02,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+240,0,5.1,94.9,0,0,1,0,0,0,0,0,0,0,44.94,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+260,0,5.1,94.9,0,0,1,0,0,0,0,0,0,0,45.79,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+280,0,5.1,94.9,0,0,1,0,0,0,0,0,0,0,46.59,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+300,0,5.1,94.9,0,0,1,0,0,0,0,0,0,0,47.33,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+320,0,5.1,94.9,0,0,1,0,0,0,0,0,0,0,48.02,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+340,0,5.1,94.9,0,0,1,0,0,0,0,0,0,0,48.66,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+360,0,5.1,94.9,0,0,1,0,0,0,0,0,0,0,49.26,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+380,0,5.1,94.9,0,0,1,0,0,0,0,0,0,0,49.82,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+400,0,5.1,94.9,0,0,1,0,0,0,0,0,0,0,50.33,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+80,0,10,90,0,0,1,0,0,0,0,0,0,0,26.33,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+100,0,10,90,0,0,1,0,0,0,0,0,0,0,29.26,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+120,0,10,90,0,0,1,0,0,0,0,0,0,0,31.72,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+140,0,10,90,0,0,1,0,0,0,0,0,0,0,33.85,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+160,0,10,90,0,0,1,0,0,0,0,0,0,0,35.74,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+180,0,10,90,0,0,1,0,0,0,0,0,0,0,37.42,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+200,0,10,90,0,0,1,0,0,0,0,0,0,0,38.9,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+220,0,10,90,0,0,1,0,0,0,0,0,0,0,40.22,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+240,0,10,90,0,0,1,0,0,0,0,0,0,0,41.42,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+260,0,10,90,0,0,1,0,0,0,0,0,0,0,42.53,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+280,0,10,90,0,0,1,0,0,0,0,0,0,0,43.57,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+300,0,10,90,0,0,1,0,0,0,0,0,0,0,44.55,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+1073.5,96,0,0,4,0,1,0,0,0,0,0,0,0,44.5,Experiment,Thermophysical Properties of Matter - The TPRC Data Series. Volume 1. Thermal Conductivity - Metallic Elements and Alloys
+1073.5,88,0,0,12,0,1,0,0,0,0,0,0,0,41,Experiment,Thermophysical Properties of Matter - The TPRC Data Series. Volume 1. Thermal Conductivity - Metallic Elements and Alloys
+1173.3,88,0,0,12,0,1,0,0,0,0,0,0,0,44,Experiment,Thermophysical Properties of Matter - The TPRC Data Series. Volume 1. Thermal Conductivity - Metallic Elements and Alloys
+850,75,0,0,25,0,0,0.611807,0,0.388193,0,0,0,0,30,Experiment,"Argonne National Laboratory, Chemical Technology Division Annual Technical Report for 1986, 1987, n.d."
+899.9,75,0,0,25,0,0.372739,0.627261,0,0,0,0,0,0,31.3,Experiment,"Argonne National Laboratory, Chemical Technology Division Annual Technical Report for 1986, 1987, n.d."
+949.7,75,0,0,25,0,0.476592,0,0.523408,0,0,0,0,0,32.5,Experiment,"Argonne National Laboratory, Chemical Technology Division Annual Technical Report for 1986, 1987, n.d."
+999.6,75,0,0,25,0,1,0,0,0,0,0,0,0,33.7,Experiment,"Argonne National Laboratory, Chemical Technology Division Annual Technical Report for 1986, 1987, n.d."
+1049.5,75,0,0,25,0,1,0,0,0,0,0,0,0,34.8,Experiment,"Argonne National Laboratory, Chemical Technology Division Annual Technical Report for 1986, 1987, n.d."
+1099.3,75,0,0,25,0,1,0,0,0,0,0,0,0,35.7,Experiment,"Argonne National Laboratory, Chemical Technology Division Annual Technical Report for 1986, 1987, n.d."
+1149.2,75,0,0,25,0,1,0,0,0,0,0,0,0,36.7,Experiment,"Argonne National Laboratory, Chemical Technology Division Annual Technical Report for 1986, 1987, n.d."
+1199.1,75,0,0,25,0,1,0,0,0,0,0,0,0,37.6,Experiment,"Argonne National Laboratory, Chemical Technology Division Annual Technical Report for 1986, 1987, n.d."
+889.6,60,0,0,40,0,0.374661,0,0.625339,0,0,0,0,0,25.7,Experiment,Thermophysical Properties of Matter - The TPRC Data Series. Volume 1. Thermal Conductivity - Metallic Elements and Alloys
+973.8,60,0,0,40,0,0.973285,0,0,0.026715,0,0,0,0,28.1,Experiment,Thermophysical Properties of Matter - The TPRC Data Series. Volume 1. Thermal Conductivity - Metallic Elements and Alloys
+1073.5,60,0,0,40,0,1,0,0,0,0,0,0,0,31,Experiment,Thermophysical Properties of Matter - The TPRC Data Series. Volume 1. Thermal Conductivity - Metallic Elements and Alloys
+1173.3,60,0,0,40,0,1,0,0,0,0,0,0,0,33.9,Experiment,Thermophysical Properties of Matter - The TPRC Data Series. Volume 1. Thermal Conductivity - Metallic Elements and Alloys
+387.3,10,0,90,0,0,1,0,0,0,0,0,0,0,16.5,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+466.7,10,0,90,0,0,1,0,0,0,0,0,0,0,19.1,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+546,10,0,90,0,0,1,0,0,0,0,0,0,0,21.6,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+625.4,10,0,90,0,0,1,0,0,0,0,0,0,0,23.9,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+716.7,10,0,90,0,0,1,0,0,0,0,0,0,0,26.4,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+796,10,0,90,0,0,1,0,0,0,0,0,0,0,28.7,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+879.4,10,0,90,0,0,1,0,0,0,0,0,0,0,30.8,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+958.7,10,0,90,0,0,1,0,0,0,0,0,0,0,32.8,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+1006.3,10,0,90,0,0,1,0,0,0,0,0,0,0,33.8,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+1081.7,10,0,90,0,0,1,0,0,0,0,0,0,0,35.8,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+1145.2,10,0,90,0,0,1,0,0,0,0,0,0,0,37.2,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+363.5,9,0,91,0,0,1,0,0,0,0,0,0,0,17.7,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+478.6,9,0,91,0,0,1,0,0,0,0,0,0,0,20.4,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+585.7,9,0,91,0,0,1,0,0,0,0,0,0,0,23.6,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+700.8,9,0,91,0,0,1,0,0,0,0,0,0,0,26.8,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+811.9,9,0,91,0,0,1,0,0,0,0,0,0,0,30.3,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+923,9,0,91,0,0,1,0,0,0,0,0,0,0,34,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+1034.1,9,0,91,0,0,1,0,0,0,0,0,0,0,38.5,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+1145.2,9,0,91,0,0,1,0,0,0,0,0,0,0,42.5,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+1256.3,9,0,91,0,0,1,0,0,0,0,0,0,0,47.1,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+363.5,4,0,96,0,0,1,0,0,0,0,0,0,0,24.1,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+478.6,4,0,96,0,0,1,0,0,0,0,0,0,0,27.8,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+589.7,4,0,96,0,0,1,0,0,0,0,0,0,0,31,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+700.8,4,0,96,0,0,1,0,0,0,0,0,0,0,34.2,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+811.9,4,0,96,0,0,1,0,0,0,0,0,0,0,37.6,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+923,4,0,96,0,0,1,0,0,0,0,0,0,0,40.8,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+1034.1,4,0,96,0,0,1,0,0,0,0,0,0,0,44.1,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+1149.2,4,0,96,0,0,1,0,0,0,0,0,0,0,46.8,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+1256.3,4,0,96,0,0,1,0,0,0,0,0,0,0,49.4,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+395.2,89,11,0,0,0,0,0.681187,0,0,0,0.318813,0,0,20.5,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+462.7,89,11,0,0,0,0,0.683983,0,0,0,0.316017,0,0,21.6,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+526.2,89,11,0,0,0,0,0.686436,0,0,0,0.313564,0,0,23.2,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+858.7,89,11,0,0,0,0.629339,0.370661,0,0,0,0,0,0,25.1,Experiment,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+875.4,78,22,0,0,0,1,0,0,0,0,0,0,0,30.1,Experiment,Thermal Properties of Uranium-Molybdenum alloys: Phase decomposition effects of heat treatments
+970.6,78,22,0,0,0,1,0,0,0,0,0,0,0,33.4,Experiment,Thermal Properties of Uranium-Molybdenum alloys: Phase decomposition effects of heat treatments
+1073.8,78,22,0,0,0,1,0,0,0,0,0,0,0,37.5,Experiment,Thermal Properties of Uranium-Molybdenum alloys: Phase decomposition effects of heat treatments
+323,96,0,0,4,0,0,0.938959,0,0.061041,0,0,0,0,23.2,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+373,96,0,0,4,0,0,0.93865,0,0.06135,0,0,0,0,24.1,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+423,96,0,0,4,0,0,0.938389,0,0.061611,0,0,0,0,25.1,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+473,96,0,0,4,0,0,0.938191,0,0.061809,0,0,0,0,26.1,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+523,96,0,0,4,0,0,0.93809,0,0.06191,0,0,0,0,27.3,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+573,96,0,0,4,0,0,0.938139,0,0.061861,0,0,0,0,28.6,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+623,96,0,0,4,0,0,0.938406,0,0.061594,0,0,0,0,29.8,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+673,96,0,0,4,0,0,0.938973,0,0.061027,0,0,0,0,31.1,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+723,96,0,0,4,0,0,0.939929,0,0.060071,0,0,0,0,32.6,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+773,96,0,0,4,0,0,0.941364,0,0.058636,0,0,0,0,34.1,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+823,96,0,0,4,0,0,0.943368,0,0.056632,0,0,0,0,35.6,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+873,96,0,0,4,0,0,0.946031,0,0.053969,0,0,0,0,37.2,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+323,88,0,0,12,0,0,0.816877,0,0.183123,0,0,0,0,19.8,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+373,88,0,0,12,0,0,0.815943,0,0.184057,0,0,0,0,21,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+423,88,0,0,12,0,0,0.815129,0,0.184871,0,0,0,0,22,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+473,88,0,0,12,0,0,0.814439,0,0.185561,0,0,0,0,22.9,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+523,88,0,0,12,0,0,0.813892,0,0.186108,0,0,0,0,24,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+573,88,0,0,12,0,0,0.81353,0,0.18647,0,0,0,0,25.1,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+623,88,0,0,12,0,0,0.813409,0,0.186591,0,0,0,0,26.6,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+673,88,0,0,12,0,0,0.81353,0,0.18647,0,0,0,0,28.1,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+723,88,0,0,12,0,0,0.813409,0,0.186591,0,0,0,0,29.5,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+773,88,0,0,12,0,0,0.815207,0,0.184793,0,0,0,0,30.9,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+823,88,0,0,12,0,0,0.816788,0,0.183212,0,0,0,0,32.4,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+873,88,0,0,12,0,0,0.81899,0,0.18101,0,0,0,0,34,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+323,86,0,0,14,0,0,0.786357,0,0.213643,0,0,0,0,21,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+373,86,0,0,14,0,0,0.785266,0,0.214734,0,0,0,0,22.1,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+423,86,0,0,14,0,0,0.784314,0,0.215686,0,0,0,0,23.3,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+473,86,0,0,14,0,0,0.783501,0,0.216499,0,0,0,0,24.5,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+523,86,0,0,14,0,0,0.782843,0,0.217157,0,0,0,0,26,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+573,86,0,0,14,0,0,0.782378,0,0.217622,0,0,0,0,27.6,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+623,86,0,0,14,0,0,0.782159,0,0.217841,0,0,0,0,28.9,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+673,86,0,0,14,0,0,0.782252,0,0.217748,0,0,0,0,30.4,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+723,86,0,0,14,0,0,0.78273,0,0.21727,0,0,0,0,31.6,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+773,86,0,0,14,0,0,0.783668,0,0.216332,0,0,0,0,32.8,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+823,86,0,0,14,0,0,0.785143,0,0.214857,0,0,0,0,33.9,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+873,86,0,0,14,0,0,0.78723,0,0.21277,0,0,0,0,35.6,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+323,78,0,0,22,0,0,0.64274,0,0.335726,0,0,0,0,18.6,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+373,78,0,0,22,0,0,0.662559,0,0.337441,0,0,0,0,19.1,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+423,78,0,0,22,0,0,0.661054,0,0.338946,0,0,0,0,20.2,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+473,78,0,0,22,0,0,0.659748,0,0.340252,0,0,0,0,21.2,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+523,78,0,0,22,0,0,0.658645,0,0.341355,0,0,0,0,22.5,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+573,78,0,0,22,0,0,0.65777,0,0.34223,0,0,0,0,23.7,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+623,78,0,0,22,0,0,0.657162,0,0.342838,0,0,0,0,24.7,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+673,78,0,0,22,0,0,0.656875,0,0.343124,0,0,0,0,25.7,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+723,78,0,0,22,0,0,0.656971,0,0.343029,0,0,0,0,26.6,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+773,78,0,0,22,0,0,0.657511,0,0.342489,0,0,0,0,27.6,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+823,78,0,0,22,0,0,0.658562,0,0.341438,0,0,0,0,28.6,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+873,78,0,0,22,0,0,0.660189,0,0.339811,0,0,0,0,29.7,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+300,65,0,0,35,0,0,0.467271,0,0.532729,0,0,0,0,13.9,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+400,65,0,0,35,0,0,0.461824,0,0.538176,0,0,0,0,152,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+500,65,0,0,35,0,0,0.45763,0,0.54237,0,0,0,0,17.6,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+600,65,0,0,35,0,0,0.454572,0,0.545428,0,0,0,0,20.6,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+700,65,0,0,35,0,0,0.452808,0,0.547195,0,0,0,0,24,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+800,65,0,0,35,0,0,0.452641,0,0.547359,0,0,0,0,26.4,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+880,65,0,0,35,0,0,0.453916,0,0.546084,0,0,0,0,27.1,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+300,48,0,0,52,0,0,0.208517,0,0.791483,0,0,0,0,5.9,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+400,48,0,0,52,0,0,0.20042,0,0.79958,0,0,0,0,7.5,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+500,48,0,0,52,0,0,0.194134,0,0.805866,0,0,0,0,9.2,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+600,48,0,0,52,0,0,0.189329,0,0.810671,0,0,0,0,11.1,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+700,48,0,0,52,0,0,0.185943,0,0.814057,0,0,0,0,13.2,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+800,48,0,0,52,0,0,0.184081,0,0.815919,0,0,0,0,15.7,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+880,48,0,0,52,0,0,0.18381,0,0.81619,0,0,0,0,18.2,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+300,28,0,0,72,0,0,0,0,1,0,0,0,0,5.5,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+400,28,0,0,72,0,0,0,0,1,0,0,0,0,7.1,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+500,28,0,0,72,0,0,0,0,1,0,0,0,0,8.8,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+600,28,0,0,72,0,0,0,0,1,0,0,0,0,10.7,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+700,28,0,0,72,0,0,0,0,1,0,0,0,0,12.9,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+800,28,0,0,72,0,0,0,0,1,0,0,0,0,15.3,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+880,28,0,0,72,0,0,0,0,1,0,0,0,0,16.4,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+300,9,0,0,91,0,0,0,0,0.341551,0,0,0.658449,0,7.4,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+400,9,0,0,91,0,0,0,0,0.360238,0,0,0.639762,0,9.5,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+500,9,0,0,91,0,0,0,0,0.38173,0,0,0.62827,0,11.4,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+600,9,0,0,91,0,0,0,0,0.405282,0,0,0.594718,0,13.2,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+700,9,0,0,91,0,0,0,0,0.425349,0,0,0.574651,0,14.6,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+800,9,0,0,91,0,0,0,0,0.426097,0,0,0.573903,0,15.8,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+880,9,0,0,91,0,0.44961,0,0,0,0,0,0.55039,0,16.5,Experiment,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+473,99.5,0.5,0,0,0,0,1,0,0,0,0,0,0,27,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+573,99.5,0.5,0,0,0,0,1,0,0,0,0,0,0,29.9,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+673,99.5,0.5,0,0,0,0,1,0,0,0,0,0,0,32.9,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+773,99.5,0.5,0,0,0,0,1,0,0,0,0,0,0,35.8,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+823,99.5,0.5,0,0,0,0,1,0,0,0,0,0,0,37.3,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+473,96,4,0,0,0,0,0.898904,0,0,0,0.101096,0,0,23.2,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+573,96,4,0,0,0,0,0.903814,0,0,0,0.096186,0,0,27.3,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+673,96,4,0,0,0,0,0.908177,0,0,0,0.091823,0,0,31.4,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+773,96,4,0,0,0,0,0.912056,0,0,0,0.087944,0,0,35.4,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+293,96.17861803,0,0,3.82138197,0,0,0.941883,0,0.085117,0,0,0,0,22.6,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+373,96.17861803,0,0,3.82138197,0,0,0.94139,0,0.05861,0,0,0,0,24,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+473,96.17861803,0,0,3.82138197,0,0,0.940954,0,0.059046,0,0,0,0,26,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+573,96.17861803,0,0,3.82138197,0,0,0.94092,0,0.05908,0,0,0,0,28.5,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+673,96.17861803,0,0,3.82138197,0,0,0.941772,0,0.058228,0,0,0,0,31,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+773,96.17861803,0,0,3.82138197,0,0,0.94418,0,0.05582,0,0,0,0,34,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+873,96.17861803,0,0,3.82138197,0,0,0.948867,0,0.051133,0,0,0,0,37,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+973,96.17861803,0,0,3.82138197,0,0.376528,0,0.623472,0,0,0,0,0,40.5,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+1073,96.17861803,0,0,3.82138197,0,1,0,0,0,0,0,0,0,44.5,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+298,1.171506777,0,0,98.82849322,0,0,0,0,0.044412,0,0,0.955588,0,14,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+323,1.171506777,0,0,98.82849322,0,0,0,0,0.044986,0,0,0.955014,0,14.1,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+373,1.171506777,0,0,98.82849322,0,0,0,0,0.046172,0,0,0.953828,0,14.2,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+415,1.171506777,0,0,98.82849322,0,0,0,0,0.47177,0,0,0.952823,0,14.3,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+423,1.171506777,0,0,98.82849322,0,0,0,0,0.047365,0,0,0.952635,0,14.3,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+473,1.171506777,0,0,98.82849322,0,0,0,0,0.048449,0,0,0.951551,0,14.4,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+523,1.171506777,0,0,98.82849322,0,0,0,0,0.049195,0,0,0.950805,0,14.5,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+533,1.171506777,0,0,98.82849322,0,0,0,0,0.049274,0,0,0.950726,0,14.6,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+573,1.171506777,0,0,98.82849322,0,0,0,0,0.049238,0,0,0.950762,0,14.7,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+298,5.872960688,0,0,94.12703931,0,0,0,0,0.222651,0,0,0.777349,0,11.1,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+323,5.872960688,0,0,94.12703931,0,0,0,0,0.225544,0,0,0.774456,0,11.3,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+373,5.872960688,0,0,94.12703931,0,0,0,0,0.231604,0,0,0.768396,0,11.6,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+415,5.872960688,0,0,94.12703931,0,0,0,0,0.237011,0,0,0.762989,0,11.9,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+423,5.872960688,0,0,94.12703931,0,0,0,0,0.238075,0,0,0.761925,0,12,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+473,5.872960688,0,0,94.12703931,0,0,0,0,0.244947,0,0,0.755053,0,12.3,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+523,5.872960688,0,0,94.12703931,0,0,0,0,0.252099,0,0,0.747901,0,12.7,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+533,5.872960688,0,0,94.12703931,0,0,0,0,0.25354,0,0,0.74646,0,12.8,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+573,5.872960688,0,0,94.12703931,0,0,0,0,0.259229,0,0,0.740771,0,13,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+293,87.92601386,0,0,12.07398614,0,0,0.816374,0,0.183626,0,0,0,0,19,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+373,87.92601386,0,0,12.07398614,0,0,0.814808,0,0.185192,0,0,0,0,21,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+473,87.92601386,0,0,12.07398614,0,0,0.813294,0,0.186706,0,0,0,0,23,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+573,87.92601386,0,0,12.07398614,0,0,0.812378,0,0.187622,0,0,0,0,25,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+673,87.92601386,0,0,12.07398614,0,0,0.812437,0,0.187563,0,0,0,0,28,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+773,87.92601386,0,0,12.07398614,0,0,0.81404,0,0.18596,0,0,0,0,31,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+873,87.92601386,0,0,12.07398614,0,0,0.817815,0,0.182185,0,0,0,0,34,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+973,87.92601386,0,0,12.07398614,0,1,0,0,0,0,0,0,0,37,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+1073,87.92601386,0,0,12.07398614,0,1,0,0,0,0,0,0,0,41,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+1173,87.92601386,0,0,12.07398614,0,1,0,0,0,0,0,0,0,44,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+293,60.52282378,0,0,39.47717622,0,0,0.399617,0,0.600383,0,0,0,0,11,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+373,60.52282378,0,0,39.47717622,0,0,0.394486,0,0.605514,0,0,0,0,13,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+473,60.52282378,0,0,39.47717622,0,0,0.389393,0,0.610607,0,0,0,0,15,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+573,60.52282378,0,0,39.47717622,0,0,0.385544,0,0.614456,0,0,0,0,17,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+673,60.52282378,0,0,39.47717622,0,0,0.382972,0,0.617028,0,0,0,0,20,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+773,60.52282378,0,0,39.47717622,0,0,0.381903,0,0.618097,0,0,0,0,22,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+873,60.52282378,0,0,39.47717622,0,0,0.38265,0,0.61735,0,0,0,0,25,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+973,60.52282378,0,0,39.47717622,0,0.945178,0,0,0,0.054822,0,0,0,28,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+1073,60.52282378,0,0,39.47717622,0,1,0,0,0,0,0,0,0,31,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+1173,60.52282378,0,0,39.47717622,0,1,0,0,0,0,0,0,0,34,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+293,36.50454873,0,0,63.49545127,0,0,0.034338,0,0.965662,0,0,0,0,7,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+373,36.50454873,0,0,63.49545127,0,0,0.026084,0,0.973916,0,0,0,0,8,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+473,36.50454873,0,0,63.49545127,0,0,0.017852,0,0.982148,0,0,0,0,10,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+573,36.50454873,0,0,63.49545127,0,0,0.011434,0,0.988566,0,0,0,0,12,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+673,36.50454873,0,0,63.49545127,0,0,0.006555,0,0.993445,0,0,0,0,14,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+773,36.50454873,0,0,63.49545127,0,0,0.003144,0,0.996856,0,0,0,0,17,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+873,36.50454873,0,0,63.49545127,0,0,0.001238,0,0.998762,0,0,0,0,20,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+973,36.50454873,0,0,63.49545127,0,1,0,0,0,0,0,0,0,24,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+1073,36.50454873,0,0,63.49545127,0,1,0,0,0,0,0,0,0,28,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+1173,36.50454873,0,0,63.49545127,0,1,0,0,0,0,0,0,0,33,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+293,14.10865822,0,0,85.89134178,0,0,0,0,0.5335112,0,0,0.466488,0,9,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+373,14.10865822,0,0,85.89134178,0,0,0,0,0.556434,0,0,0.443566,0,10,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+473,14.10865822,0,0,85.89134178,0,0,0,0,0.589161,0,0,0.410839,0,11,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+573,14.10865822,0,0,85.89134178,0,0,0,0,0.62708,0,0,0.37292,0,12,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+673,14.10865822,0,0,85.89134178,0,0,0,0,0.666293,0,0,0.333707,0,14,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+773,14.10865822,0,0,85.89134178,0,0,0,0,0.689993,0,0,0.310007,0,16,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+873,14.10865822,0,0,85.89134178,0,0,0,0,0.664882,0,0,0.335118,0,18,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+973,14.10865822,0,0,85.89134178,0,1,0,0,0,0,0,0,0,21,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+1073,14.10865822,0,0,85.89134178,0,1,0,0,0,0,0,0,0,25,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+1173,14.10865822,0,0,85.89134178,0,1,0,0,0,0,0,0,0,29,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+293,5.872960688,0,0,94.12703931,0,0,0,0,0.22208,0,0,0.77792,0,11,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+373,5.872960688,0,0,94.12703931,0,0,0,0,0.231602,0,0,0.768398,0,12,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+473,5.872960688,0,0,94.12703931,0,0,0,0,0.244945,0,0,0.755055,0,12,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+573,5.872960688,0,0,94.12703931,0,0,0,0,0.259226,0,0,0.740774,0,13,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+293,1.171506777,0,0,98.82849322,0,0,0,0,0.044299,0,0,0.955701,0,14,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+373,1.171506777,0,0,98.82849322,0,0,0,0,0.046171,0,0,0.953829,0,14,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+473,1.171506777,0,0,98.82849322,0,0,0,0,0.048449,0,0,0.951551,0,14,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+573,1.171506777,0,0,98.82849322,0,0,0,0,0.049237,0,0,0.950763,0,15,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+673,1.171506777,0,0,98.82849322,0,0,0,0,0.04496,0,0,0.95504,0,15,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+250,0,100,0,0,0,1,0,0,0,0,0,0,0,140,Experiment,Thermal Conductivity of the Elements
+273.2,0,100,0,0,0,1,0,0,0,0,0,0,0,139,Experiment,Thermal Conductivity of the Elements
+298.2,0,100,0,0,0,1,0,0,0,0,0,0,0,138,Experiment,Thermal Conductivity of the Elements
+300,0,100,0,0,0,1,0,0,0,0,0,0,0,138,Experiment,Thermal Conductivity of the Elements
+323.2,0,100,0,0,0,1,0,0,0,0,0,0,0,138,Experiment,Thermal Conductivity of the Elements
+350,0,100,0,0,0,1,0,0,0,0,0,0,0,136,Experiment,Thermal Conductivity of the Elements
+373.2,0,100,0,0,0,1,0,0,0,0,0,0,0,135,Experiment,Thermal Conductivity of the Elements
+400,0,100,0,0,0,1,0,0,0,0,0,0,0,134,Experiment,Thermal Conductivity of the Elements
+473.2,0,100,0,0,0,1,0,0,0,0,0,0,0,132,Experiment,Thermal Conductivity of the Elements
+500,0,100,0,0,0,1,0,0,0,0,0,0,0,130,Experiment,Thermal Conductivity of the Elements
+573.2,0,100,0,0,0,1,0,0,0,0,0,0,0,127,Experiment,Thermal Conductivity of the Elements
+600,0,100,0,0,0,1,0,0,0,0,0,0,0,126,Experiment,Thermal Conductivity of the Elements
+673.2,0,100,0,0,0,1,0,0,0,0,0,0,0,123,Experiment,Thermal Conductivity of the Elements
+700,0,100,0,0,0,1,0,0,0,0,0,0,0,122,Experiment,Thermal Conductivity of the Elements
+773.2,0,100,0,0,0,1,0,0,0,0,0,0,0,119,Experiment,Thermal Conductivity of the Elements
+800,0,100,0,0,0,1,0,0,0,0,0,0,0,118,Experiment,Thermal Conductivity of the Elements
+873.2,0,100,0,0,0,1,0,0,0,0,0,0,0,116,Experiment,Thermal Conductivity of the Elements
+900,0,100,0,0,0,1,0,0,0,0,0,0,0,115,Experiment,Thermal Conductivity of the Elements
+973.2,0,100,0,0,0,1,0,0,0,0,0,0,0,113,Experiment,Thermal Conductivity of the Elements
+1000,0,100,0,0,0,1,0,0,0,0,0,0,0,112,Experiment,Thermal Conductivity of the Elements
+1073.2,0,100,0,0,0,1,0,0,0,0,0,0,0,109,Experiment,Thermal Conductivity of the Elements
+1100,0,100,0,0,0,1,0,0,0,0,0,0,0,108,Experiment,Thermal Conductivity of the Elements
+1173.2,0,100,0,0,0,1,0,0,0,0,0,0,0,106,Experiment,Thermal Conductivity of the Elements
+1200,0,100,0,0,0,1,0,0,0,0,0,0,0,105,Experiment,Thermal Conductivity of the Elements
+1273.2,0,100,0,0,0,1,0,0,0,0,0,0,0,103,Experiment,Thermal Conductivity of the Elements
+1300,0,100,0,0,0,1,0,0,0,0,0,0,0,103,Experiment,Thermal Conductivity of the Elements
+1373.2,0,100,0,0,0,1,0,0,0,0,0,0,0,101,Experiment,Thermal Conductivity of the Elements
+1400,0,100,0,0,0,1,0,0,0,0,0,0,0,100,Experiment,Thermal Conductivity of the Elements
+1473.2,0,100,0,0,0,1,0,0,0,0,0,0,0,98.5,Experiment,Thermal Conductivity of the Elements
+1500,0,100,0,0,0,1,0,0,0,0,0,0,0,98,Experiment,Thermal Conductivity of the Elements
+1573.2,0,100,0,0,0,1,0,0,0,0,0,0,0,96.6,Experiment,Thermal Conductivity of the Elements
+1600,0,100,0,0,0,1,0,0,0,0,0,0,0,96,Experiment,Thermal Conductivity of the Elements
+1673.2,0,100,0,0,0,1,0,0,0,0,0,0,0,94.8,Experiment,Thermal Conductivity of the Elements
+1700,0,100,0,0,0,1,0,0,0,0,0,0,0,94.4,Experiment,Thermal Conductivity of the Elements
+1773.2,0,100,0,0,0,1,0,0,0,0,0,0,0,93.3,Experiment,Thermal Conductivity of the Elements
+1800,0,100,0,0,0,1,0,0,0,0,0,0,0,92.9,Experiment,Thermal Conductivity of the Elements
+1873.2,0,100,0,0,0,1,0,0,0,0,0,0,0,91.8,Experiment,Thermal Conductivity of the Elements
+1900,0,100,0,0,0,1,0,0,0,0,0,0,0,91.5,Experiment,Thermal Conductivity of the Elements
+1973.2,0,100,0,0,0,1,0,0,0,0,0,0,0,90.6,Experiment,Thermal Conductivity of the Elements
+2000,0,100,0,0,0,1,0,0,0,0,0,0,0,90.3,Experiment,Thermal Conductivity of the Elements
+2073.2,0,100,0,0,0,1,0,0,0,0,0,0,0,89.4,Experiment,Thermal Conductivity of the Elements
+2173.2,0,100,0,0,0,1,0,0,0,0,0,0,0,88.5,Experiment,Thermal Conductivity of the Elements
+2200,0,100,0,0,0,1,0,0,0,0,0,0,0,88.2,Experiment,Thermal Conductivity of the Elements
+2273.2,0,100,0,0,0,1,0,0,0,0,0,0,0,87.6,Experiment,Thermal Conductivity of the Elements
+2400,0,100,0,0,0,1,0,0,0,0,0,0,0,86.6,Experiment,Thermal Conductivity of the Elements
+2473.2,0,100,0,0,0,1,0,0,0,0,0,0,0,86.1,Experiment,Thermal Conductivity of the Elements
+2600,0,100,0,0,0,1,0,0,0,0,0,0,0,85.2,Experiment,Thermal Conductivity of the Elements
+2673.2,0,100,0,0,0,1,0,0,0,0,0,0,0,84.8,Experiment,Thermal Conductivity of the Elements
+250,0,0,100,0,0,1,0,0,0,0,0,0,0,53,Experiment,Thermal Conductivity of the Elements
+273.2,0,0,100,0,0,1,0,0,0,0,0,0,0,53.3,Experiment,Thermal Conductivity of the Elements
+298.2,0,0,100,0,0,1,0,0,0,0,0,0,0,53.7,Experiment,Thermal Conductivity of the Elements
+300,0,0,100,0,0,1,0,0,0,0,0,0,0,53.7,Experiment,Thermal Conductivity of the Elements
+323.2,0,0,100,0,0,1,0,0,0,0,0,0,0,54,Experiment,Thermal Conductivity of the Elements
+350,0,0,100,0,0,1,0,0,0,0,0,0,0,54.4,Experiment,Thermal Conductivity of the Elements
+373.2,0,0,100,0,0,1,0,0,0,0,0,0,0,54.8,Experiment,Thermal Conductivity of the Elements
+400,0,0,100,0,0,1,0,0,0,0,0,0,0,55.2,Experiment,Thermal Conductivity of the Elements
+473.2,0,0,100,0,0,1,0,0,0,0,0,0,0,56.3,Experiment,Thermal Conductivity of the Elements
+500,0,0,100,0,0,1,0,0,0,0,0,0,0,56.7,Experiment,Thermal Conductivity of the Elements
+573.2,0,0,100,0,0,1,0,0,0,0,0,0,0,57.8,Experiment,Thermal Conductivity of the Elements
+600,0,0,100,0,0,1,0,0,0,0,0,0,0,58.2,Experiment,Thermal Conductivity of the Elements
+673.2,0,0,100,0,0,1,0,0,0,0,0,0,0,59.4,Experiment,Thermal Conductivity of the Elements
+700,0,0,100,0,0,1,0,0,0,0,0,0,0,59.8,Experiment,Thermal Conductivity of the Elements
+773.2,0,0,100,0,0,1,0,0,0,0,0,0,0,60.9,Experiment,Thermal Conductivity of the Elements
+800,0,0,100,0,0,1,0,0,0,0,0,0,0,61.3,Experiment,Thermal Conductivity of the Elements
+873.2,0,0,100,0,0,1,0,0,0,0,0,0,0,62.5,Experiment,Thermal Conductivity of the Elements
+900,0,0,100,0,0,1,0,0,0,0,0,0,0,62.9,Experiment,Thermal Conductivity of the Elements
+973.2,0,0,100,0,0,1,0,0,0,0,0,0,0,64,Experiment,Thermal Conductivity of the Elements
+1000,0,0,100,0,0,1,0,0,0,0,0,0,0,64.4,Experiment,Thermal Conductivity of the Elements
+1073.2,0,0,100,0,0,1,0,0,0,0,0,0,0,65.6,Experiment,Thermal Conductivity of the Elements
+1100,0,0,100,0,0,1,0,0,0,0,0,0,0,65.9,Experiment,Thermal Conductivity of the Elements
+1173.2,0,0,100,0,0,1,0,0,0,0,0,0,0,67.1,Experiment,Thermal Conductivity of the Elements
+1200,0,0,100,0,0,1,0,0,0,0,0,0,0,67.5,Experiment,Thermal Conductivity of the Elements
+1273.2,0,0,100,0,0,1,0,0,0,0,0,0,0,68.6,Experiment,Thermal Conductivity of the Elements
+1300,0,0,100,0,0,1,0,0,0,0,0,0,0,69,Experiment,Thermal Conductivity of the Elements
+1373.2,0,0,100,0,0,1,0,0,0,0,0,0,0,70.1,Experiment,Thermal Conductivity of the Elements
+1400,0,0,100,0,0,1,0,0,0,0,0,0,0,70.5,Experiment,Thermal Conductivity of the Elements
+1473.2,0,0,100,0,0,1,0,0,0,0,0,0,0,71.7,Experiment,Thermal Conductivity of the Elements
+1500,0,0,100,0,0,1,0,0,0,0,0,0,0,72.1,Experiment,Thermal Conductivity of the Elements
+1573.2,0,0,100,0,0,1,0,0,0,0,0,0,0,73.2,Experiment,Thermal Conductivity of the Elements
+1600,0,0,100,0,0,1,0,0,0,0,0,0,0,73.6,Experiment,Thermal Conductivity of the Elements
+1673.2,0,0,100,0,0,1,0,0,0,0,0,0,0,74.7,Experiment,Thermal Conductivity of the Elements
+1700,0,0,100,0,0,1,0,0,0,0,0,0,0,75.1,Experiment,Thermal Conductivity of the Elements
+1773.2,0,0,100,0,0,1,0,0,0,0,0,0,0,76.1,Experiment,Thermal Conductivity of the Elements
+1800,0,0,100,0,0,1,0,0,0,0,0,0,0,76.5,Experiment,Thermal Conductivity of the Elements
+1873.2,0,0,100,0,0,1,0,0,0,0,0,0,0,77.5,Experiment,Thermal Conductivity of the Elements
+1900,0,0,100,0,0,1,0,0,0,0,0,0,0,77.8,Experiment,Thermal Conductivity of the Elements
+1973.2,0,0,100,0,0,1,0,0,0,0,0,0,0,78.7,Experiment,Thermal Conductivity of the Elements
+2000,0,0,100,0,0,1,0,0,0,0,0,0,0,79.1,Experiment,Thermal Conductivity of the Elements
+2073.2,0,0,100,0,0,1,0,0,0,0,0,0,0,80.1,Experiment,Thermal Conductivity of the Elements
+2173.2,0,0,100,0,0,1,0,0,0,0,0,0,0,81.2,Experiment,Thermal Conductivity of the Elements
+2200,0,0,100,0,0,1,0,0,0,0,0,0,0,81.5,Experiment,Thermal Conductivity of the Elements
+1073.2,100,0,0,0,0,1,0,0,0,0,0,0,0,45.6,Experiment,Thermal Conductivity of the Elements
+1100,100,0,0,0,0,1,0,0,0,0,0,0,0,46.3,Experiment,Thermal Conductivity of the Elements
+1173.2,100,0,0,0,0,1,0,0,0,0,0,0,0,48.3,Experiment,Thermal Conductivity of the Elements
+1200,100,0,0,0,0,1,0,0,0,0,0,0,0,49,Experiment,Thermal Conductivity of the Elements
+1200,0,0,0,100,0,1,0,0,0,0,0,0,0,26,Experiment,Thermal Conductivity of the Elements
+1300,0,0,0,100,0,1,0,0,0,0,0,0,0,27,Experiment,Thermal Conductivity of the Elements
+1400,0,0,0,100,0,1,0,0,0,0,0,0,0,27.9,Experiment,Thermal Conductivity of the Elements
+1500,0,0,0,100,0,1,0,0,0,0,0,0,0,28.8,Experiment,Thermal Conductivity of the Elements
+1600,0,0,0,100,0,1,0,0,0,0,0,0,0,29.7,Experiment,Thermal Conductivity of the Elements
+1700,0,0,0,100,0,1,0,0,0,0,0,0,0,30.6,Experiment,Thermal Conductivity of the Elements
+1800,0,0,0,100,0,1,0,0,0,0,0,0,0,31.4,Experiment,Thermal Conductivity of the Elements
+1900,0,0,0,100,0,1,0,0,0,0,0,0,0,32.2,Experiment,Thermal Conductivity of the Elements
+2000,0,0,0,100,0,1,0,0,0,0,0,0,0,33,Experiment,Thermal Conductivity of the Elements
+373,0,0,98.98170217,1.018297834,0,1,0,0,0,0,0,0,0,47.4,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+473,0,0,98.98170217,1.018297834,0,1,0,0,0,0,0,0,0,49.5,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+573,0,0,98.98170217,1.018297834,0,1,0,0,0,0,0,0,0,51.4,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+673,0,0,98.98170217,1.018297834,0,1,0,0,0,0,0,0,0,53,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+773,0,0,98.98170217,1.018297834,0,1,0,0,0,0,0,0,0,54.6,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+873,0,0,98.98170217,1.018297834,0,1,0,0,0,0,0,0,0,56,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+973,0,0,98.98170217,1.018297834,0,1,0,0,0,0,0,0,0,57.4,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+1073,0,0,98.98170217,1.018297834,0,1,0,0,0,0,0,0,0,58.8,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+1173,0,0,98.98170217,1.018297834,0,1,0,0,0,0,0,0,0,30.1,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+1273,0,0,98.98170217,1.018297834,0,1,0,0,0,0,0,0,0,61.4,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+1373,0,0,98.98170217,1.018297834,0,1,0,0,0,0,0,0,0,62.7,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+1423,0,0,98.98170217,1.018297834,0,1,0,0,0,0,0,0,0,63.4,Experiment,Metals: Electronic Transport Phenomena ﹞ Thermal Conductivity of Pure Metals and Alloys
+400,88.45248781,11.54751219,0,0,0,0,0.664688,0,0,0,0.335312,0,0,22.1,Experiment,"Y. S. Touloukian, R.W. Powell, C.Y. Ho and P.G. Klemens, Thermophysical Properties of Matter, vol. 1, IFI/Plenum, New York"
+450,88.45248781,11.54751219,0,0,0,0,0.666717,0,0,0,0.333283,0,0,22.8,Experiment,"Y. S. Touloukian, R.W. Powell, C.Y. Ho and P.G. Klemens, Thermophysical Properties of Matter, vol. 1, IFI/Plenum, New York"
+500,88.45248781,11.54751219,0,0,0,0,0.668642,0,0,0,0.331358,0,0,23.5,Experiment,"Y. S. Touloukian, R.W. Powell, C.Y. Ho and P.G. Klemens, Thermophysical Properties of Matter, vol. 1, IFI/Plenum, New York"
+550,88.45248781,11.54751219,0,0,0,0,0.67046,0,0,0,0.32954,0,0,24.2,Experiment,"Y. S. Touloukian, R.W. Powell, C.Y. Ho and P.G. Klemens, Thermophysical Properties of Matter, vol. 1, IFI/Plenum, New York"
+600,88.45248781,11.54751219,0,0,0,0,0.672175,0,0,0,0.327825,0,0,24.9,Experiment,"Y. S. Touloukian, R.W. Powell, C.Y. Ho and P.G. Klemens, Thermophysical Properties of Matter, vol. 1, IFI/Plenum, New York"
+650,88.45248781,11.54751219,0,0,0,0,0.673791,0,0,0,0.326209,0,0,25.6,Experiment,"Y. S. Touloukian, R.W. Powell, C.Y. Ho and P.G. Klemens, Thermophysical Properties of Matter, vol. 1, IFI/Plenum, New York"
+700,88.45248781,11.54751219,0,0,0,0,0.675313,0,0,0,0.324687,0,0,26.9,Experiment,"Y. S. Touloukian, R.W. Powell, C.Y. Ho and P.G. Klemens, Thermophysical Properties of Matter, vol. 1, IFI/Plenum, New York"
+750,88.45248781,11.54751219,0,0,0,0,0.67675,0,0,0,0.32325,0,0,28.2,Experiment,"Y. S. Touloukian, R.W. Powell, C.Y. Ho and P.G. Klemens, Thermophysical Properties of Matter, vol. 1, IFI/Plenum, New York"
+800,88.45248781,11.54751219,0,0,0,0,0.678106,0,0,0,0.321894,0,0,29.5,Experiment,"Y. S. Touloukian, R.W. Powell, C.Y. Ho and P.G. Klemens, Thermophysical Properties of Matter, vol. 1, IFI/Plenum, New York"
+283,82.25767374,17.74232626,0,0,0,0,0.472076,0,0,0,0.527924,0,0,14.2,Experiment,"Lee, S.-H., Kim, J.-C., Park, J.-M., Ryu, H.-J., Kim, C.-K. , ※An Investigation of the Thermophysical Properties of U-Mo Dispersion Fuel Meats,§ Proceedings of the 2000 International Meeting on Reduced Enrichment for Research and Test Reactors, Las Vegas,NV, October 1-6, ANL/TD/TM01-12 (2001). "
+373,80.30064055,19.69935945,0,0,0,0,0.415262,0,0,0,0.584738,0,0,16.7,Experiment,"Konobeevsky, S.T.,※Some Physical Properties of Uranium, Plutonium, and their Alloys,§Proceedings of the Second UN International Conference on the Peaceful Uses of AtomicEnergy, Paper P/2230 (1958). "
+473,80.30064055,19.69935945,0,0,0,0,0.417805,0,0,0,0.582195,0,0,20.9,Experiment,"Konobeevsky, S.T.,※Some Physical Properties of Uranium, Plutonium, and their Alloys,§Proceedings of the Second UN International Conference on the Peaceful Uses of AtomicEnergy, Paper P/2230 (1958). "
+573,80.30064055,19.69935945,0,0,0,0,0.420086,0,0,0,0.579914,0,0,26.8,Experiment,"Konobeevsky, S.T.,※Some Physical Properties of Uranium, Plutonium, and their Alloys,§Proceedings of the Second UN International Conference on the Peaceful Uses of AtomicEnergy, Paper P/2230 (1958). "
+673,80.30064055,19.69935945,0,0,0,0,0.422115,0,0,0,0.577885,0,0,32.6,Experiment,"Konobeevsky, S.T.,※Some Physical Properties of Uranium, Plutonium, and their Alloys,§Proceedings of the Second UN International Conference on the Peaceful Uses of AtomicEnergy, Paper P/2230 (1958). "
+773,80.30064055,19.69935945,0,0,0,0,0.423918,0,0,0,0.576082,0,0,38.5,Experiment,"Konobeevsky, S.T.,※Some Physical Properties of Uranium, Plutonium, and their Alloys,§Proceedings of the Second UN International Conference on the Peaceful Uses of AtomicEnergy, Paper P/2230 (1958). "
+293,79.91535389,20.08464611,0,0,0,0,0.40142,0,0,0,0.59858,0,0,14.3,Experiment,Heat capacity measurements of U0.80Zr0.20 and U0.80Mo0.20 alloys from room temperature to 1300 K
+373,79.91535389,20.08464611,0,0,0,0,0.40353,0,0,0,0.59647,0,0,16.6,Experiment,Heat capacity measurements of U0.80Zr0.20 and U0.80Mo0.20 alloys from room temperature to 1300 K
+473,79.91535389,20.08464611,0,0,0,0,0.406,0,0,0,0.594,0,0,19.4,Experiment,Heat capacity measurements of U0.80Zr0.20 and U0.80Mo0.20 alloys from room temperature to 1300 K
+573,79.91535389,20.08464611,0,0,0,0,0.408218,0,0,0,0.591782,0,0,22.3,Experiment,Heat capacity measurements of U0.80Zr0.20 and U0.80Mo0.20 alloys from room temperature to 1300 K
+673,79.91535389,20.08464611,0,0,0,0,0.410189,0,0,0,0.589811,0,0,25.1,Experiment,Heat capacity measurements of U0.80Zr0.20 and U0.80Mo0.20 alloys from room temperature to 1300 K
+773,79.91535389,20.08464611,0,0,0,0,0.411941,0,0,0,0.588059,0,0,27.9,Experiment,Heat capacity measurements of U0.80Zr0.20 and U0.80Mo0.20 alloys from room temperature to 1300 K
+873,79.91535389,20.08464611,0,0,0,1,0,0,0,0,0,0,0,31.1,Experiment,Heat capacity measurements of U0.80Zr0.20 and U0.80Mo0.20 alloys from room temperature to 1300 K
+296,78.39408107,21.60591893,0,0,0,0,0.355397,0,0,0,0.644603,0,0,12.1,Experiment,"Klein, J.L., ※Uranium and It＊s Alloys,§ in Nuclear Reactor Fuel Elements, ed. A.R.Kaufmann (1962). "
+373,78.39408107,21.60591893,0,0,0,0,0.357194,0,0,0,0.642806,0,0,14.2,Experiment,"Klein, J.L., ※Uranium and It＊s Alloys,§ in Nuclear Reactor Fuel Elements, ed. A.R.Kaufmann (1962). "
+473,78.39408107,21.60591893,0,0,0,0,0.359381,0,0,0,0.640619,0,0,14.2,Experiment,"Klein, J.L., ※Uranium and It＊s Alloys,§ in Nuclear Reactor Fuel Elements, ed. A.R.Kaufmann (1962). "
+573,78.39408107,21.60591893,0,0,0,0,0.361344,0,0,0,0.638656,0,0,17.2,Experiment,"Klein, J.L., ※Uranium and It＊s Alloys,§ in Nuclear Reactor Fuel Elements, ed. A.R.Kaufmann (1962). "
+673,78.39408107,21.60591893,0,0,0,0,0.363088,0,0,0,0.636912,0,0,20.1,Experiment,"Klein, J.L., ※Uranium and It＊s Alloys,§ in Nuclear Reactor Fuel Elements, ed. A.R.Kaufmann (1962). "
+773,78.39408107,21.60591893,0,0,0,0,0.364639,0,0,0,0.635361,0,0,23,Experiment,"Klein, J.L., ※Uranium and It＊s Alloys,§ in Nuclear Reactor Fuel Elements, ed. A.R.Kaufmann (1962). "
+873,78.39408107,21.60591893,0,0,0,1,0,0,0,0,0,0,0,26.4,Experiment,"Klein, J.L., ※Uranium and It＊s Alloys,§ in Nuclear Reactor Fuel Elements, ed. A.R.Kaufmann (1962). "
+973,78.39408107,21.60591893,0,0,0,1,0,0,0,0,0,0,0,30.1,Experiment,"Klein, J.L., ※Uranium and It＊s Alloys,§ in Nuclear Reactor Fuel Elements, ed. A.R.Kaufmann (1962). "
+1073,78.39408107,21.60591893,0,0,0,1,0,0,0,0,0,0,0,33.9,Experiment,"Klein, J.L., ※Uranium and It＊s Alloys,§ in Nuclear Reactor Fuel Elements, ed. A.R.Kaufmann (1962). "
+1273,78.39408107,21.60591893,0,0,0,1,0,0,0,0,0,0,0,37.7,Experiment,"Klein, J.L., ※Uranium and It＊s Alloys,§ in Nuclear Reactor Fuel Elements, ed. A.R.Kaufmann (1962). "
+293,77.088485,22.911515,0,0,0,0,0.315769,0,0,0,0.684231,0,0,11.9,Experiment,"A. Saller, R.F. Dickerson, A.A. Bauer and N.E. Daniel, Properties of a Fissium-Type Alloy,Battelle Memorial Institute, Report BMI-1123 (1956)."
+373,77.088485,22.911515,0,0,0,0,0.317428,0,0,0,0.682572,0,0,14.4,Experiment,"A. Saller, R.F. Dickerson, A.A. Bauer and N.E. Daniel, Properties of a Fissium-Type Alloy,Battelle Memorial Institute, Report BMI-1123 (1956)."
+473,77.088485,22.911515,0,0,0,0,0.319372,0,0,0,0.680628,0,0,17.5,Experiment,"A. Saller, R.F. Dickerson, A.A. Bauer and N.E. Daniel, Properties of a Fissium-Type Alloy,Battelle Memorial Institute, Report BMI-1123 (1956)."
+573,77.088485,22.911515,0,0,0,0,0.321116,0,0,0,0.678884,0,0,20.6,Experiment,"A. Saller, R.F. Dickerson, A.A. Bauer and N.E. Daniel, Properties of a Fissium-Type Alloy,Battelle Memorial Institute, Report BMI-1123 (1956)."
+673,77.088485,22.911515,0,0,0,0,0.322666,0,0,0,0.677334,0,0,23.7,Experiment,"A. Saller, R.F. Dickerson, A.A. Bauer and N.E. Daniel, Properties of a Fissium-Type Alloy,Battelle Memorial Institute, Report BMI-1123 (1956)."
+773,77.088485,22.911515,0,0,0,0,0.324044,0,0,0,0.675956,0,0,26.9,Experiment,"A. Saller, R.F. Dickerson, A.A. Bauer and N.E. Daniel, Properties of a Fissium-Type Alloy,Battelle Memorial Institute, Report BMI-1123 (1956)."
+873,77.088485,22.911515,0,0,0,1,0,0,0,0,0,0,0,29.9,Experiment,"A. Saller, R.F. Dickerson, A.A. Bauer and N.E. Daniel, Properties of a Fissium-Type Alloy,Battelle Memorial Institute, Report BMI-1123 (1956)."
+283,74.72476902,25.27523098,0,0,0,0,0.24399,0,0,0,0.75601,0,0,13.8,Experiment,An Investigation of the Thermophysical Properties of U-Mo Dispersion Fuel Meats
+373,90.22185703,0,0,0,9.778142975,0,0.813118,0,0,0,0,0,0.188688,21.5,Experiment,"Thermal conductivities of actinides (U, Pu, Np, Cm, Am) and uranium-alloys (U每Zr, U每Pu每Zr and U每Pu每TRU每Zr)"
+473,90.22185703,0,0,0,9.778142975,0,0.86224,0,0,0,0,0,0.13776,23.6,Experiment,"Thermal conductivities of actinides (U, Pu, Np, Cm, Am) and uranium-alloys (U每Zr, U每Pu每Zr and U每Pu每TRU每Zr)"
+573,90.22185703,0,0,0,9.778142975,0,0.926637,0,0,0,0,0,0.073363,26.1,Experiment,"Thermal conductivities of actinides (U, Pu, Np, Cm, Am) and uranium-alloys (U每Zr, U每Pu每Zr and U每Pu每TRU每Zr)"
+673,90.22185703,0,0,0,9.778142975,0,1,0,0,0,0,0,0,29.1,Experiment,"Thermal conductivities of actinides (U, Pu, Np, Cm, Am) and uranium-alloys (U每Zr, U每Pu每Zr and U每Pu每TRU每Zr)"
+773,90.22185703,0,0,0,9.778142975,0,1,0,0,0,0,0,0,32.5,Experiment,"Thermal conductivities of actinides (U, Pu, Np, Cm, Am) and uranium-alloys (U每Zr, U每Pu每Zr and U每Pu每TRU每Zr)"
+873,90.22185703,0,0,0,9.778142975,0,0.932247,0.067753,0,0,0,0,0,36.6,Experiment,"Thermal conductivities of actinides (U, Pu, Np, Cm, Am) and uranium-alloys (U每Zr, U每Pu每Zr and U每Pu每TRU每Zr)"
+973,90.22185703,0,0,0,9.778142975,0,0,1,0,0,0,0,0,39.7,Experiment,"Thermal conductivities of actinides (U, Pu, Np, Cm, Am) and uranium-alloys (U每Zr, U每Pu每Zr and U每Pu每TRU每Zr)"
+1058,90.22185703,0,0,0,9.778142975,1,0,0,0,0,0,0,0,41.9,Experiment,"Thermal conductivities of actinides (U, Pu, Np, Cm, Am) and uranium-alloys (U每Zr, U每Pu每Zr and U每Pu每TRU每Zr)"
+400,100,0,0,0,0,0,1,0,0,0,0,0,0,28,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,100,0,0,0,0,0,1,0,0,0,0,0,0,30,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,100,0,0,0,0,0,1,0,0,0,0,0,0,33,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,100,0,0,0,0,0,1,0,0,0,0,0,0,36,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,100,0,0,0,0,0,1,0,0,0,0,0,0,38,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,100,0,0,0,0,0,1,0,0,0,0,0,0,41,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,100,0,0,0,0,0,0,1,0,0,0,0,0,44,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,100,0,0,0,0,1,0,0,0,0,0,0,0,46,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,100,0,0,0,0,1,0,0,0,0,0,0,0,49,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,100,0,0,0,0,1,0,0,0,0,0,0,0,52,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1700,100,0,0,0,0,0,0,0,0,0,0,1,0,67,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,90,0,0,10,0,0,0.846242,0,0.153758,0,0,0,0,24,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,90,0,0,10,0,0,0.845123,0,0.154877,0,0,0,0,27,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,90,0,0,10,0,0,0.844636,0,0.155364,0,0,0,0,29,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,90,0,0,10,0,0,0.845249,0,0.154751,0,0,0,0,32,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,90,0,0,10,0,0,0.847583,0,0.152417,0,0,0,0,35,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,90,0,0,10,0,0.142631,0.857369,0,0,0,0,0,0,37,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,90,0,0,10,0,1,0,0,0,0,0,0,0,40,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,90,0,0,10,0,1,0,0,0,0,0,0,0,43,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,90,0,0,10,0,1,0,0,0,0,0,0,0,45,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,90,0,0,10,0,1,0,0,0,0,0,0,0,48,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,90,0,0,10,0,1,0,0,0,0,0,0,0,51,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,80,0,0,20,0,0,0.692475,0,0.307525,0,0,0,0,20,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,80,0,0,20,0,0,0.690126,0,0.309874,0,0,0,0,23,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,80,0,0,20,0,0,0.68861,0,0.31139,0,0,0,0,25,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,80,0,0,20,0,0,0.688271,0,0.311729,0,0,0,0,28,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,80,0,0,20,0,0,0.689607,0,0.310393,0,0,0,0,31,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,80,0,0,20,0,0.296119,0.703881,0,0,0,0,0,0,33,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,80,0,0,20,0,1,0,0,0,0,0,0,0,36,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,80,0,0,20,0,1,0,0,0,0,0,0,0,38,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,80,0,0,20,0,1,0,0,0,0,0,0,0,41,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,80,0,0,20,0,1,0,0,0,0,0,0,0,44,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,80,0,0,20,0,1,0,0,0,0,0,0,0,46,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1500,80,0,0,20,0,1,0,0,0,0,0,0,0,52,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,70,0,0,30,0,0,0.538708,0,0.461292,0,0,0,0,16,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,70,0,0,30,0,0,0.535128,0,0.464872,0,0,0,0,19,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,70,0,0,30,0,0,0.532585,0,0.467415,0,0,0,0,22,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,70,0,0,30,0,0,0.531293,0,0.468707,0,0,0,0,24,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,70,0,0,30,0,0,0.53163,0,0.46837,0,0,0,0,27,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,70,0,0,30,0,0.449606,0.550394,0,0,0,0,0,0,29,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,70,0,0,30,0,1,0,0,0,0,0,0,0,32,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,70,0,0,30,0,1,0,0,0,0,0,0,0,34,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,70,0,0,30,0,1,0,0,0,0,0,0,0,37,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,70,0,0,30,0,1,0,0,0,0,0,0,0,39,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,70,0,0,30,0,1,0,0,0,0,0,0,0,42,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1500,70,0,0,30,0,1,0,0,0,0,0,0,0,47,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,60,0,0,40,0,0,0.38494,0,0.61506,0,0,0,0,13,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,60,0,0,40,0,0,0.380131,0,0.619869,0,0,0,0,16,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,60,0,0,40,0,0,0.37656,0,0.62344,0,0,0,0,18,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,60,0,0,40,0,0,0.374316,0,0.625684,0,0,0,0,21,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,60,0,0,40,0,0,0.373653,0,0.626347,0,0,0,0,23,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,60,0,0,40,0,0.603093,0.396907,0,0,0,0,0,0,26,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,60,0,0,40,0,1,0,0,0,0,0,0,0,28,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,60,0,0,40,0,1,0,0,0,0,0,0,0,30,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,60,0,0,40,0,1,0,0,0,0,0,0,0,33,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,60,0,0,40,0,1,0,0,0,0,0,0,0,35,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,60,0,0,40,0,1,0,0,0,0,0,0,0,38,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1500,60,0,0,40,0,1,0,0,0,0,0,0,0,43,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1600,60,0,0,40,0,1,0,0,0,0,0,0,0,45,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,50,0,0,50,0,0,0.231173,0,0.768827,0,0,0,0,11,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,50,0,0,50,0,0,0.225134,0,0.774866,0,0,0,0,13,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,50,0,0,50,0,0,0.220534,0,0.779466,0,0,0,0,15,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,50,0,0,50,0,0,0.217338,0,0.782662,0,0,0,0,18,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,50,0,0,50,0,0,0.215676,0,0.784324,0,0,0,0,20,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,50,0,0,50,0,0.756581,0.243419,0,0,0,0,0,0,22,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,50,0,0,50,0,1,0,0,0,0,0,0,0,25,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,50,0,0,50,0,1,0,0,0,0,0,0,0,27,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,50,0,0,50,0,1,0,0,0,0,0,0,0,29,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,50,0,0,50,0,1,0,0,0,0,0,0,0,32,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,50,0,0,50,0,1,0,0,0,0,0,0,0,34,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1500,50,0,0,50,0,1,0,0,0,0,0,0,0,38,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1600,50,0,0,50,0,1,0,0,0,0,0,0,0,41,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1700,50,0,0,50,0,1,0,0,0,0,0,0,0,43,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,40,0,0,60,0,0,0.077406,0,0.922594,0,0,0,0,9,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,40,0,0,60,0,0,0.070136,0,0.929864,0,0,0,0,11,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,40,0,0,60,0,0,0.064509,0,0.935491,0,0,0,0,14,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,40,0,0,60,0,0,0.06036,0,0.93964,0,0,0,0,16,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,40,0,0,60,0,0,0.057699,0,0.942301,0,0,0,0,18,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,40,0,0,60,0,0.910068,0.089932,0,0,0,0,0,0,20,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,40,0,0,60,0,1,0,0,0,0,0,0,0,22,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,40,0,0,60,0,1,0,0,0,0,0,0,0,24,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,40,0,0,60,0,1,0,0,0,0,0,0,0,27,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,40,0,0,60,0,1,0,0,0,0,0,0,0,29,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,40,0,0,60,0,1,0,0,0,0,0,0,0,31,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1500,40,0,0,60,0,1,0,0,0,0,0,0,0,35,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1600,40,0,0,60,0,1,0,0,0,0,0,0,0,37,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1700,40,0,0,60,0,1,0,0,0,0,0,0,0,39,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,30,0,0,70,0,0,0,0,1,0,0,0,0,8,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,30,0,0,70,0,0,0,0,1,0,0,0,0,10,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,30,0,0,70,0,0,0,0,1,0,0,0,0,12,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,30,0,0,70,0,0,0,0,1,0,0,0,0,14,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,30,0,0,70,0,0,0,0,1,0,0,0,0,16,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,30,0,0,70,0,0,0,0,1,0,0,0,0,18,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,30,0,0,70,0,1,0,0,0,0,0,0,0,20,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,30,0,0,70,0,1,0,0,0,0,0,0,0,22,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,30,0,0,70,0,1,0,0,0,0,0,0,0,24,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,30,0,0,70,0,1,0,0,0,0,0,0,0,26,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,30,0,0,70,0,1,0,0,0,0,0,0,0,28,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1500,30,0,0,70,0,1,0,0,0,0,0,0,0,32,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1600,30,0,0,70,0,1,0,0,0,0,0,0,0,34,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1700,30,0,0,70,0,1,0,0,0,0,0,0,0,36,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,20,0,0,80,0,0,0,0,0.80063,0,0,0.19937,0,8,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,20,0,0,80,0,0,0,0,0.849378,0,0,0.150622,0,9,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,20,0,0,80,0,0,0,0,0.906194,0,0,0.093806,0,11,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,20,0,0,80,0,0,0,0,0.96373,0,0,0.03627,0,13,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,20,0,0,80,0,0,0,0,0.993255,0,0,0.006745,0,15,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,20,0,0,80,0,1,0,0,0,0,0,0,0,17,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,20,0,0,80,0,1,0,0,0,0,0,0,0,19,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,20,0,0,80,0,1,0,0,0,0,0,0,0,21,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,20,0,0,80,0,1,0,0,0,0,0,0,0,22,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,20,0,0,80,0,1,0,0,0,0,0,0,0,24,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,20,0,0,80,0,1,0,0,0,0,0,0,0,26,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1500,20,0,0,80,0,1,0,0,0,0,0,0,0,30,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1600,20,0,0,80,0,1,0,0,0,0,0,0,0,32,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1700,20,0,0,80,0,1,0,0,0,0,0,0,0,33,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,10,0,0,90,0,0,0,0,0.400274,0,0,0.599726,0,8,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,10,0,0,90,0,0,0,0,0.424243,0,0,0.575757,0,10,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,10,0,0,90,0,0,0,0,0.450819,0,0,0.549181,0,12,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,10,0,0,90,0,0,0,0,0.474293,0,0,0.525707,0,13,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,10,0,0,90,0,0,0,0,0.477657,0,0,0.522343,0,15,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,10,0,0,90,0,0.56887,0,0,0,0,0,0.43113,0,17,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,10,0,0,90,0,1,0,0,0,0,0,0,0,19,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,10,0,0,90,0,1,0,0,0,0,0,0,0,20,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,10,0,0,90,0,1,0,0,0,0,0,0,0,22,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,10,0,0,90,0,1,0,0,0,0,0,0,0,24,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,10,0,0,90,0,1,0,0,0,0,0,0,0,25,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1500,10,0,0,90,0,1,0,0,0,0,0,0,0,28,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1600,10,0,0,90,0,1,0,0,0,0,0,0,0,30,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1700,10,0,0,90,0,1,0,0,0,0,0,0,0,32,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,0,0,0,100,0,0,0,0,0,0,0,1,0,13,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,0,0,0,100,0,0,0,0,0,0,0,1,0,14,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,0,0,0,100,0,0,0,0,0,0,0,1,0,15,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,0,0,0,100,0,0,0,0,0,0,0,1,0,17,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,0,0,0,100,0,0,0,0,0,0,0,1,0,18,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,0,0,0,100,0,0,0,0,0,0,0,1,0,19,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,0,0,0,100,0,0,0,0,0,0,0,1,0,21,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,0,0,0,100,0,0,0,0,0,0,0,1,0,22,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,0,0,0,100,0,1,0,0,0,0,0,0,0,24,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,0,0,0,100,0,1,0,0,0,0,0,0,0,25,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,0,0,0,100,0,1,0,0,0,0,0,0,0,26,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1500,0,0,0,100,0,1,0,0,0,0,0,0,0,29,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1600,0,0,0,100,0,1,0,0,0,0,0,0,0,31,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1700,0,0,0,100,0,1,0,0,0,0,0,0,0,32,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,90,0,10,0,0,0.120659,0.879341,0,0,0,0,0,0,23,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,90,0,10,0,0,0.121855,0.878145,0,0,0,0,0,0,26,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,90,0,10,0,0,0.122495,0.877505,0,0,0,0,0,0,29,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,90,0,10,0,0,0.122647,0.877353,0,0,0,0,0,0,32,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,90,0,10,0,0,0.122899,0.877101,0,0,0,0,0,0,35,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,90,0,10,0,0,0.124916,0.875084,0,0,0,0,0,0,38,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,90,0,10,0,0,1,0,0,0,0,0,0,0,40,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,90,0,10,0,0,1,0,0,0,0,0,0,0,43,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,90,0,10,0,0,1,0,0,0,0,0,0,0,46,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,90,0,10,0,0,1,0,0,0,0,0,0,0,49,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,90,0,10,0,0,1,0,0,0,0,0,0,0,52,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,80,0,20,0,0,0.241577,0.758423,0,0,0,0,0,0,19,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,80,0,20,0,0,0.24493,0.75507,0,0,0,0,0,0,22,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,80,0,20,0,0,0.248397,0.751603,0,0,0,0,0,0,25,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,80,0,20,0,0,0.251351,0.747649,0,0,0,0,0,0,28,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,80,0,20,0,0,0.257949,0.742051,0,0,0,0,0,0,31,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,80,0,20,0,0,0.268456,0.731544,0,0,0,0,0,0,34,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,80,0,20,0,0,1,0,0,0,0,0,0,0,37,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,80,0,20,0,0,1,0,0,0,0,0,0,0,40,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,80,0,20,0,0,1,0,0,0,0,0,0,0,43,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,80,0,20,0,0,1,0,0,0,0,0,0,0,46,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,80,0,20,0,0,1,0,0,0,0,0,0,0,48,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1500,80,0,20,0,0,1,0,0,0,0,0,0,0,54,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,70,0,30,0,0,0.362494,0.637506,0,0,0,0,0,0,15,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,70,0,30,0,0,0.368005,0.631995,0,0,0,0,0,0,19,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,70,0,30,0,0,0.377921,0.622079,0,0,0,0,0,0,22,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,70,0,30,0,0,0.386951,0.613049,0,0,0,0,0,0,25,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,70,0,30,0,0,0.400887,0.599113,0,0,0,0,0,0,28,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,70,0,30,0,0,0.411995,0.588005,0,0,0,0,0,0,31,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,70,0,30,0,0,0.818273,0,0,0,0.181727,0,0,0,34,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,70,0,30,0,0,1,0,0,0,0,0,0,0,36,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,70,0,30,0,0,1,0,0,0,0,0,0,0,39,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,70,0,30,0,0,1,0,0,0,0,0,0,0,42,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,70,0,30,0,0,1,0,0,0,0,0,0,0,45,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1500,70,0,30,0,0,1,0,0,0,0,0,0,0,51,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1600,70,0,30,0,0,1,0,0,0,0,0,0,0,53,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,60,0,40,0,0,0.483412,0.516588,0,0,0,0,0,0,13,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,60,0,40,0,0,0.491079,0.508921,0,0,0,0,0,0,16,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,60,0,40,0,0,0.505576,0.494424,0,0,0,0,0,0,19,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,60,0,40,0,0,0.519078,0.480922,0,0,0,0,0,0,22,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,60,0,40,0,0,0.539587,0.460413,0,0,0,0,0,0,25,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,60,0,40,0,0,0.555923,0.444077,0,0,0,0,0,0,28,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,60,0,40,0,0,0.401442,0,0,0,0.598558,0,0,0,30,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,60,0,40,0,0,0.708045,0,0,0,0.291955,0,0,0,33,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,60,0,40,0,0,1,0,0,0,0,0,0,0,36,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,60,0,40,0,0,1,0,0,0,0,0,0,0,39,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,60,0,40,0,0,1,0,0,0,0,0,0,0,42,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1500,60,0,40,0,0,1,0,0,0,0,0,0,0,47,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1600,60,0,40,0,0,1,0,0,0,0,0,0,0,50,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1700,60,0,40,0,0,1,0,0,0,0,0,0,0,53,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,50,0,50,0,0,0.604329,0.395671,0,0,0,0,0,0,11,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,50,0,50,0,0,0.614154,0.385846,0,0,0,0,0,0,14,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,50,0,50,0,0,0.633231,0.366769,0,0,0,0,0,0,17,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,50,0,50,0,0,0.651205,0.348795,0,0,0,0,0,0,20,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,50,0,50,0,0,0.678286,0.321714,0,0,0,0,0,0,22,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,50,0,50,0,0,0.699578,0.300422,0,0,0,0,0,0,25,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,50,0,50,0,0,0.621156,0,0,0,0.378844,0,0,0,28,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,50,0,50,0,0,1,0,0,0,0,0,0,0,30,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,50,0,50,0,0,0.590203,0,0,0,0.409797,0,0,0,33,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,50,0,50,0,0,1,0,0,0,0,0,0,0,36,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,50,0,50,0,0,1,0,0,0,0,0,0,0,39,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1500,50,0,50,0,0,1,0,0,0,0,0,0,0,44,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1600,50,0,50,0,0,1,0,0,0,0,0,0,0,47,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1700,50,0,50,0,0,1,0,0,0,0,0,0,0,49,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,40,0,60,0,0,0.725247,0.274753,0,0,0,0,0,0,11,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,40,0,60,0,0,0.737228,0.262772,0,0,0,0,0,0,13,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,40,0,60,0,0,0.760887,0.239113,0,0,0,0,0,0,16,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,40,0,60,0,0,0.783332,0.216668,0,0,0,0,0,0,19,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,40,0,60,0,0,0.798153,0.201847,0,0,0,0,0,0,21,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,40,0,60,0,0,0.842614,0.157386,0,0,0,0,0,0,24,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,40,0,60,0,0,0.840871,0,0,0,0.159129,0,0,0,27,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,40,0,60,0,0,0.90338,0,0,0,0.09662,0,0,0,29,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,40,0,60,0,0,1,0,0,0,0,0,0,0,32,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,40,0,60,0,0,1,0,0,0,0,0,0,0,34,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,40,0,60,0,0,1,0,0,0,0,0,0,0,37,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1500,40,0,60,0,0,1,0,0,0,0,0,0,0,42,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1600,40,0,60,0,0,1,0,0,0,0,0,0,0,45,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1700,40,0,60,0,0,1,0,0,0,0,0,0,0,47,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,30,0,70,0,0,0.846164,0.153836,0,0,0,0,0,0,11,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,30,0,70,0,0,0.860303,0.139697,0,0,0,0,0,0,13,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,30,0,70,0,0,0.877905,0.122095,0,0,0,0,0,0,16,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,30,0,70,0,0,0.900872,0.099128,0,0,0,0,0,0,19,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,30,0,70,0,0,0.933203,0.066797,0,0,0,0,0,0,21,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,30,0,70,0,0,0.986154,0.013846,0,0,0,0,0,0,24,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,30,0,70,0,0,1,0,0,0,0,0,0,0,26,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,30,0,70,0,0,1,0,0,0,0,0,0,0,29,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,30,0,70,0,0,1,0,0,0,0,0,0,0,31,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,30,0,70,0,0,1,0,0,0,0,0,0,0,34,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,30,0,70,0,0,1,0,0,0,0,0,0,0,36,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1500,30,0,70,0,0,1,0,0,0,0,0,0,0,41,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1600,30,0,70,0,0,1,0,0,0,0,0,0,0,43,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1700,30,0,70,0,0,1,0,0,0,0,0,0,0,46,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,20,0,80,0,0,0.967082,0.032918,0,0,0,0,0,0,12,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,20,0,80,0,0,0.983378,0.016622,0,0,0,0,0,0,15,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,20,0,80,0,0,1,0,0,0,0,0,0,0,17,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,20,0,80,0,0,1,0,0,0,0,0,0,0,20,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,20,0,80,0,0,1,0,0,0,0,0,0,0,23,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,20,0,80,0,0,1,0,0,0,0,0,0,0,25,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,20,0,80,0,0,1,0,0,0,0,0,0,0,28,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,20,0,80,0,0,1,0,0,0,0,0,0,0,30,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,20,0,80,0,0,1,0,0,0,0,0,0,0,32,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,20,0,80,0,0,1,0,0,0,0,0,0,0,35,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,20,0,80,0,0,1,0,0,0,0,0,0,0,37,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1500,20,0,80,0,0,1,0,0,0,0,0,0,0,42,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1600,20,0,80,0,0,1,0,0,0,0,0,0,0,44,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1700,20,0,80,0,0,1,0,0,0,0,0,0,0,47,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,10,0,90,0,0,1,0,0,0,0,0,0,0,17,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,10,0,90,0,0,1,0,0,0,0,0,0,0,20,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,10,0,90,0,0,1,0,0,0,0,0,0,0,23,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,10,0,90,0,0,1,0,0,0,0,0,0,0,26,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,10,0,90,0,0,1,0,0,0,0,0,0,0,29,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,10,0,90,0,0,1,0,0,0,0,0,0,0,31,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,10,0,90,0,0,1,0,0,0,0,0,0,0,34,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,10,0,90,0,0,1,0,0,0,0,0,0,0,36,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,10,0,90,0,0,1,0,0,0,0,0,0,0,38,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,10,0,90,0,0,1,0,0,0,0,0,0,0,41,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,10,0,90,0,0,1,0,0,0,0,0,0,0,43,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1500,10,0,90,0,0,1,0,0,0,0,0,0,0,47,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1600,10,0,90,0,0,1,0,0,0,0,0,0,0,49,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1700,10,0,90,0,0,1,0,0,0,0,0,0,0,51,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,0,0,100,0,0,1,0,0,0,0,0,0,0,57,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,0,0,100,0,0,1,0,0,0,0,0,0,0,57,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,0,0,100,0,0,1,0,0,0,0,0,0,0,58,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,0,0,100,0,0,1,0,0,0,0,0,0,0,58,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,0,0,100,0,0,1,0,0,0,0,0,0,0,59,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,0,0,100,0,0,1,0,0,0,0,0,0,0,59,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,0,0,100,0,0,1,0,0,0,0,0,0,0,60,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,0,0,100,0,0,1,0,0,0,0,0,0,0,61,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,0,0,100,0,0,1,0,0,0,0,0,0,0,62,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,0,0,100,0,0,1,0,0,0,0,0,0,0,63,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,0,0,100,0,0,1,0,0,0,0,0,0,0,64,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1500,0,0,100,0,0,1,0,0,0,0,0,0,0,66,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1600,0,0,100,0,0,1,0,0,0,0,0,0,0,67,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1700,0,0,100,0,0,1,0,0,0,0,0,0,0,68,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,90,0,10,0,0,0,0.711902,0,0,0,0.288098,0,0,20,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,90,0,10,0,0,0,0.716137,0,0,0,0.283863,0,0,23,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,90,0,10,0,0,0,0.719921,0,0,0,0.280079,0,0,27,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,90,0,10,0,0,0,0.723283,0,0,0,0.276717,0,0,30,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,90,0,10,0,0,0,0.726273,0,0,0,0.273727,0,0,33,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,90,0,10,0,0,0.872809,0.127191,0,0,0,0,0,0,36,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,90,0,10,0,0,1,0,0,0,0,0,0,0,39,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,90,0,10,0,0,1,0,0,0,0,0,0,0,42,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,90,0,10,0,0,1,0,0,0,0,0,0,0,45,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,90,0,10,0,0,1,0,0,0,0,0,0,0,48,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,90,0,10,0,0,1,0,0,0,0,0,0,0,51,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,80,0,20,0,0,0,0.406801,0,0,0,0.593199,0,0,15,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,80,0,20,0,0,0,0.409221,0,0,0,0.590779,0,0,19,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,80,0,20,0,0,0,0.411383,0,0,0,0.588617,0,0,22,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,80,0,20,0,0,0,0.413304,0,0,0,0.586696,0,0,25,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,80,0,20,0,0,0,0.415013,0,0,0,0.584987,0,0,28,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,80,0,20,0,0,1,0,0,0,0,0,0,0,32,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,80,0,20,0,0,1,0,0,0,0,0,0,0,35,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,80,0,20,0,0,1,0,0,0,0,0,0,0,38,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,80,0,20,0,0,1,0,0,0,0,0,0,0,41,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,80,0,20,0,0,1,0,0,0,0,0,0,0,44,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,80,0,20,0,0,1,0,0,0,0,0,0,0,47,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,70,0,30,0,0,0,0.1017,0,0,0,0.8983,0,0,13,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,70,0,30,0,0,0,0.102305,0,0,0,0.897695,0,0,16,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,70,0,30,0,0,0,0.102846,0,0,0,0.897154,0,0,19,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,70,0,30,0,0,0,0.103326,0,0,0,0.896674,0,0,22,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,70,0,30,0,0,0,0.103753,0,0,0,0.896247,0,0,25,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,70,0,30,0,0,1,0,0,0,0,0,0,0,28,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,70,0,30,0,0,1,0,0,0,0,0,0,0,31,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,70,0,30,0,0,1,0,0,0,0,0,0,0,34,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,70,0,30,0,0,1,0,0,0,0,0,0,0,37,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,70,0,30,0,0,1,0,0,0,0,0,0,0,40,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,70,0,30,0,0,1,0,0,0,0,0,0,0,44,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,60,0,40,0,0,0.10002,0,0,0,0,0.89998,0,0,12,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,60,0,40,0,0,0.100096,0,0,0,0,0.899904,0,0,15,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,60,0,40,0,0,0.100282,0,0,0,0,0.899718,0,0,18,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,60,0,40,0,0,0.100629,0,0,0,0,0.899371,0,0,21,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,60,0,40,0,0,0.101183,0,0,0,0,0.898817,0,0,24,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,60,0,40,0,0,0.922369,0,0,0,0.077631,0,0,0,27,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,60,0,40,0,0,0.94558,0,0,0,0.05442,0,0,0,30,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,60,0,40,0,0,0.964224,0,0,0,0.035776,0,0,0,33,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,60,0,40,0,0,0.979677,0,0,0,0.020323,0,0,0,36,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,60,0,40,0,0,0.992773,0,0,0,0.007227,0,0,0,39,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,60,0,40,0,0,1,0,0,0,0,0,0,0,42,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1500,60,0,40,0,0,1,0,0,0,0,0,0,0,48,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,50,0,50,0,0,0.25,0,0,0,0,0.75,0,0,13,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,50,0,50,0,0,0.25024,0,0,0,0,0.74976,0,0,16,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,50,0,50,0,0,0.250705,0,0,0,0,0.749295,0,0,19,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,50,0,50,0,0,0.251571,0,0,0,0,0.748429,0,0,22,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,50,0,50,0,0,0.252957,0,0,0,0,0.747043,0,0,25,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,50,0,50,0,0,0.765699,0,0,0,0.234301,0,0,0,28,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,50,0,50,0,0,0.784498,0,0,0,0.215502,0,0,0,31,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,50,0,50,0,0,0.799515,0,0,0,0.200485,0,0,0,34,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,50,0,50,0,0,0.8119,0,0,0,0.1881,0,0,0,37,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,50,0,50,0,0,0.822349,0,0,0,0.177651,0,0,0,40,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,50,0,50,0,0,0.831317,0,0,0,0.168683,0,0,0,43,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1500,50,0,50,0,0,0.839121,0,0,0,0.160879,0,0,0,48,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,40,0,60,0,0,0.4,0,0,0,0,0.6,0,0,15,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,40,0,60,0,0,0.400384,0,0,0,0,0.599616,0,0,18,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,40,0,60,0,0,0.401129,0,0,0,0,0.598871,0,0,22,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,40,0,60,0,0,0.402512,0,0,0,0,0.597488,0,0,25,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,40,0,60,0,0,0.404731,0,0,0,0,0.595269,0,0,28,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,40,0,60,0,0,0.609029,0,0,0,0.390971,0,0,0,31,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,40,0,60,0,0,0.376585,0,0,0,0.623415,0,0,0,34,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,40,0,60,0,0,0.365194,0,0,0,0.634806,0,0,0,37,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,40,0,60,0,0,0.355877,0,0,0,0.644123,0,0,0,40,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,40,0,60,0,0,0.348076,0,0,0,0.651924,0,0,0,42,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,40,0,60,0,0,0.341428,0,0,0,0.658572,0,0,0,45,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1500,40,0,60,0,0,0.335682,0,0,0,0.664318,0,0,0,51,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,30,0,70,0,0,0.55,0,0,0,0,0.45,0,0,20,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,30,0,70,0,0,0.550527,0,0,0,0,0.449473,0,0,24,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,30,0,70,0,0,0.551554,0,0,0,0,0.448446,0,0,27,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,30,0,70,0,0,0.553453,0,0,0,0,0.446547,0,0,30,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,30,0,70,0,0,0.556505,0,0,0,0,0.443495,0,0,33,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,30,0,70,0,0,0.45236,0,0,0,0.54764,0,0,0,36,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,30,0,70,0,0,0.537668,0,0,0,0.462332,0,0,0,39,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,30,0,70,0,0,0.529903,0,0,0,0.470097,0,0,0,42,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,30,0,70,0,0,0.523653,0,0,0,0.476347,0,0,0,45,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,30,0,70,0,0,0.518501,0,0,0,0.481499,0,0,0,47,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,30,0,70,0,0,0.514174,0,0,0,0.485826,0,0,0,50,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1500,30,0,70,0,0,0.510484,0,0,0,0.489516,0,0,0,55,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,20,0,80,0,0,0.7,0,0,0,0,0.3,0,0,31,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,20,0,80,0,0,0.700671,0,0,0,0,0.299329,0,0,35,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,20,0,80,0,0,0.701976,0,0,0,0,0.298024,0,0,39,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,20,0,80,0,0,0.704394,0,0,0,0,0.295606,0,0,42,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,20,0,80,0,0,0.708279,0,0,0,0,0.291721,0,0,44,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,20,0,80,0,0,0.29569,0,0,0,0.70431,0,0,0,47,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,20,0,80,0,0,0.69875,0,0,0,0.30125,0,0,0,49,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,20,0,80,0,0,0.694612,0,0,0,0.305388,0,0,0,51,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,20,0,80,0,0,0.69143,0,0,0,0.30857,0,0,0,54,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,20,0,80,0,0,0.688926,0,0,0,0.311074,0,0,0,56,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,20,0,80,0,0,0.686919,0,0,0,0.313081,0,0,0,58,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1500,20,0,80,0,0,0.685287,0,0,0,0.314713,0,0,0,63,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,10,0,90,0,0,0.850167,0,0,0,0,0.149833,0,0,63,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,10,0,90,0,0,0.850815,0,0,0,0,0.149185,0,0,65,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,10,0,90,0,0,0.8524,0,0,0,0,0.1476,0,0,66,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,10,0,90,0,0,0.855342,0,0,0,0,0.144658,0,0,67,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,10,0,90,0,0,0.860053,0,0,0,0,0.139947,0,0,67,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,10,0,90,0,0,0.139021,0,0,0,0.860979,0,0,0,68,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,10,0,90,0,0,0.859833,0,0,0,0.140167,0,0,0,68,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,10,0,90,0,0,0.859321,0,0,0,0.140679,0,0,0,69,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,10,0,90,0,0,0.859207,0,0,0,0.140793,0,0,0,70,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,10,0,90,0,0,0.859351,0,0,0,0.140649,0,0,0,71,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,10,0,90,0,0,0.859664,0,0,0,0.140336,0,0,0,72,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1500,10,0,90,0,0,0.860089,0,0,0,0.139911,0,0,0,74,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+400,0,0,100,0,0,1,0,0,0,0,0,0,0,236,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+500,0,0,100,0,0,1,0,0,0,0,0,0,0,188,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+600,0,0,100,0,0,1,0,0,0,0,0,0,0,159,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+700,0,0,100,0,0,1,0,0,0,0,0,0,0,139,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+800,0,0,100,0,0,1,0,0,0,0,0,0,0,126,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+900,0,0,100,0,0,1,0,0,0,0,0,0,0,117,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1000,0,0,100,0,0,1,0,0,0,0,0,0,0,110,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1100,0,0,100,0,0,1,0,0,0,0,0,0,0,105,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1200,0,0,100,0,0,1,0,0,0,0,0,0,0,101,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1300,0,0,100,0,0,1,0,0,0,0,0,0,0,98,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1400,0,0,100,0,0,1,0,0,0,0,0,0,0,97,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1500,0,0,100,0,0,1,0,0,0,0,0,0,0,95,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1600,0,0,100,0,0,1,0,0,0,0,0,0,0,94,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+1700,0,0,100,0,0,1,0,0,0,0,0,0,0,94,Calculation,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys

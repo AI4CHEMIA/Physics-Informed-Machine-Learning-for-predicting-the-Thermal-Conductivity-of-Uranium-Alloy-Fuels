@@ -1,0 +1,25 @@
+{
+  "n_raw": 801,
+  "n_curated": 795,
+  "n_dropped": 6,
+  "n_swapped": 119,
+  "n_phase_fixed": 4,
+  "n_groups_raw": 43,
+  "n_groups_curated": 50,
+  "systems_curated": {
+    "U-Zr": 284,
+    "U-Mo": 156,
+    "U-Nb": 149,
+    "Mo": 59,
+    "Nb": 57,
+    "Mo-Nb": 29,
+    "Zr": 23,
+    "U": 19,
+    "Nb-Zr": 11,
+    "U-Pu": 8
+  },
+  "dtype_curated": {
+    "Experiment": 403,
+    "Calculation": 392
+  }
+}

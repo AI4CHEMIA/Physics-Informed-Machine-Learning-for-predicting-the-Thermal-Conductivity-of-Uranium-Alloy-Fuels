@@ -1,0 +1,148 @@
+{
+ "confounding": {
+  "raw": {
+   "pearson_BCC_k": 0.507576362011044,
+   "partial_given_T": 0.40613216167275973,
+   "partial_given_T_comp": 0.13709353846628655,
+   "p_given_T_comp": 9.927940993907327e-05
+  },
+  "curated": {
+   "pearson_BCC_k": 0.5412504428486762,
+   "partial_given_T": 0.42009734567115814,
+   "partial_given_T_comp": 0.2187821941734096,
+   "p_given_T_comp": 4.526311734492717e-10
+  }
+ },
+ "treeshap_family_importance": {
+  "Temperature": 0.2362729012966156,
+  "Composition": 0.09195538610219955,
+  "Disorder (Nordheim/Klemens/size)": 0.03868548199534416,
+  "Pair products x_i x_j": 0.0007754738908261061,
+  "Elemental descriptors (VEC, chi, f-electrons, ...)": 0.3141106069087982,
+  "Phase constitution (CALPHAD)": 0.03729649633169174
+ },
+ "treeshap_chemistry_combined": 0.36586201190948486,
+ "treeshap_top_interactions": [
+  {
+   "strength": 0.03587498143315315,
+   "a": "x_Mo",
+   "b": "mean_Tm"
+  },
+  {
+   "strength": 0.021895602345466614,
+   "a": "x_Zr",
+   "b": "mean_Tm"
+  },
+  {
+   "strength": 0.020618552342057228,
+   "a": "mean_rho300",
+   "b": "T_Tm"
+  },
+  {
+   "strength": 0.019833536818623543,
+   "a": "mean_Tm",
+   "b": "T_Tm"
+  },
+  {
+   "strength": 0.01926361583173275,
+   "a": "dev_VEC",
+   "b": "mean_Tm"
+  },
+  {
+   "strength": 0.016808172687888145,
+   "a": "mean_Tm",
+   "b": "T"
+  },
+  {
+   "strength": 0.01596122421324253,
+   "a": "mean_Tm",
+   "b": "T_ThetaD"
+  },
+  {
+   "strength": 0.012546082027256489,
+   "a": "x_Mo",
+   "b": "mean_rho300"
+  },
+  {
+   "strength": 0.010533743537962437,
+   "a": "x_Mo",
+   "b": "mean_rWS"
+  },
+  {
+   "strength": 0.010478335432708263,
+   "a": "T_ThetaD",
+   "b": "T_Tm"
+  },
+  {
+   "strength": 0.009688992984592915,
+   "a": "mean_chi",
+   "b": "mean_Tm"
+  },
+  {
+   "strength": 0.009389313869178295,
+   "a": "mean_rWS",
+   "b": "T_ThetaD"
+  }
+ ],
+ "treeshap_model_insample_R2": 0.9996380394523117,
+ "pinn_element_params": {
+  "a": {
+   "U": 4.199999809265137,
+   "Mo": 0.6000000238418579,
+   "Nb": 0.20000000298023224,
+   "Zr": 13.229999542236328,
+   "Pu": 138.52999877929688
+  },
+  "b": {
+   "U": 85.56999969482422,
+   "Mo": 9.260000228881836,
+   "Nb": 42.75,
+   "Zr": 216.30999755859375,
+   "Pu": 0.07000000029802322
+  },
+  "d": {
+   "U": 0.5099999904632568,
+   "Mo": 9.460000038146973,
+   "Nb": 1.350000023841858,
+   "Zr": 0.6399999856948853,
+   "Pu": 0.25
+  },
+  "c": {
+   "U": 5.380000114440918,
+   "Mo": 20.329999923706055,
+   "Nb": 3.6600000858306885,
+   "Zr": 6.53000020980835,
+   "Pu": 7.230000019073486
+  }
+ },
+ "pinn_noise_exp_calc": [
+  0.021896302700042725,
+  0.01567632332444191
+ ],
+ "distilled_equation": {
+  "coefficients": {
+   "1": 3.6432,
+   "tau": 0.47669,
+   "tau^2": -0.09455,
+   "xMo": 2.19084,
+   "xMo*tau": -0.89473,
+   "xNb*tau": -0.12219,
+   "xNb^2": 3.74933,
+   "xZr": 0.89051,
+   "xPu": 0.89872,
+   "xNb*xZr": 8.63826
+  },
+  "r2_vs_ensemble": 0.8863162777618823,
+  "n_terms": 10,
+  "bic_full_terms": 20,
+  "bic_full_r2": 0.8919820285196833,
+  "data_domain_n": 70,
+  "data_RMSE": 1.4269875427429246,
+  "data_MAE": 1.1613656503039902,
+  "ens_insample_MAE_same_points": 0.3066245090809935
+ },
+ "resistivity_budget_second_phase_fraction": {
+  "U-10Zr 673 K delta": 0.155015399270031,
+  "U-10Mo 673 K gamma'": 0.2773765618174987
+ }
+}

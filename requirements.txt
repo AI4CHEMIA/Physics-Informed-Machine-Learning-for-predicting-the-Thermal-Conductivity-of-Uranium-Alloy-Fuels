@@ -1,0 +1,18 @@
+# Pinned environment used to produce every result in results/ (Python 3.13.18, Linux x86-64,
+# 2 CPU cores). Install with:  python -m pip install -r requirements.txt
+# pymatgen is optional: src/features.py falls back to a frozen copy of the same elemental table.
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+scikit-learn==1.9.1
+xgboost==3.4.1
+lightgbm==4.7.0
+shap==0.54.1
+jax==0.12.1
+jaxlib==0.12.1
+optax==0.2.9
+matplotlib==3.11.2
+pillow==12.3.0
+joblib==1.6.0
+pymatgen==2026.10.24   # optional
+pytest==9.1.1   # tests only

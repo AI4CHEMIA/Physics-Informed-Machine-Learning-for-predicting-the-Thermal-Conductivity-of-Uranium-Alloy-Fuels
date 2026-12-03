@@ -1,0 +1,26 @@
+row_id,system,fid,T,U,Mo,Nb,Zr,Pu,k,mse,excess,ref
+78,U-Mo,exp,858.7,89.0,11.0,0.0,0.0,0.0,25.1,40.80096899131242,40.77274565011664,"Thermal Conductivity of Pure Metals and Alloys, Vol. 15c, in: O. Madelung,G.K. White (Eds.), Springer-Verlag, Berlin/Heidelberg, 1991."
+792,Mo,calc,700.0,0.0,100.0,0.0,0.0,0.0,139.0,28.735829703691177,28.45321538305832,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+243,Mo,exp,250.0,0.0,100.0,0.0,0.0,0.0,140.0,14.800304946832165,13.864851561271161,Thermal Conductivity of the Elements
+777,U-Mo,calc,400.0,10.0,90.0,0.0,0.0,0.0,63.0,13.58587577485287,13.303261454220014,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+390,U-Mo,exp,1273.0,78.39408107,21.60591893,0.0,0.0,0.0,37.7,11.749661246065259,11.687036601046687,"Klein, J.L., “Uranium and It’s Alloys,” in Nuclear Reactor Fuel Elements, ed. A.R.Kaufmann (1962)."
+752,U-Mo,calc,1500.0,40.0,60.0,0.0,0.0,0.0,51.0,10.458982587183572,10.176368266550716,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+440,U-Zr,calc,1500.0,80.0,0.0,0.0,20.0,0.0,52.0,9.67497232213242,9.392358001499565,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+776,U-Mo,calc,1500.0,20.0,80.0,0.0,0.0,0.0,63.0,9.21952229912975,8.936907978496894,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+728,U-Mo,calc,1500.0,60.0,40.0,0.0,0.0,0.0,48.0,7.909218889741727,7.6266045691088715,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+452,U-Zr,calc,1500.0,70.0,0.0,0.0,30.0,0.0,47.0,7.669812382072253,7.387198061439398,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+381,U-Mo,exp,296.0,78.39408107,21.60591893,0.0,0.0,0.0,12.1,6.5678391373982405,6.560640554225793,"Klein, J.L., “Uranium and It’s Alloys,” in Nuclear Reactor Fuel Elements, ed. A.R.Kaufmann (1962)."
+764,U-Mo,calc,1500.0,30.0,70.0,0.0,0.0,0.0,55.0,6.468795788349152,6.186181467716297,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+535,U-Zr,calc,1700.0,10.0,0.0,0.0,90.0,0.0,32.0,6.387049837235824,6.104435516602969,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+802,Mo,calc,1700.0,0.0,100.0,0.0,0.0,0.0,94.0,6.076708847903107,5.794094527270252,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+788,U-Mo,calc,1500.0,10.0,90.0,0.0,0.0,0.0,74.0,5.599139928561784,5.316525607928929,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+130,U-Zr,exp,300.0,65.0,0.0,0.0,35.0,0.0,13.9,5.052369994547039,5.0431367573723325,THERMOPHYSICAL PROPERTIES OF URANIUM-ZIRCONIUM ALLOYS
+740,U-Mo,calc,1500.0,50.0,50.0,0.0,0.0,0.0,48.0,5.276924641022895,4.99431032039004,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+751,U-Mo,calc,1400.0,40.0,60.0,0.0,0.0,0.0,45.0,4.193140498272908,3.910526177640053,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+584,U-Nb,calc,1500.0,70.0,0.0,30.0,0.0,0.0,51.0,4.191120419470455,3.9085060988376004,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+572,U-Nb,calc,1500.0,80.0,0.0,20.0,0.0,0.0,54.0,3.919646450470301,3.6370321298374457,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+793,Mo,calc,800.0,0.0,100.0,0.0,0.0,0.0,126.0,3.8678389221795015,3.5852246015466465,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+439,U-Zr,calc,1400.0,80.0,0.0,0.0,20.0,0.0,46.0,3.612759396558544,3.3301450759256888,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+382,U-Mo,exp,373.0,78.39408107,21.60591893,0.0,0.0,0.0,14.2,3.036578728156227,3.0269789924080373,"Klein, J.L., “Uranium and It’s Alloys,” in Nuclear Reactor Fuel Elements, ed. A.R.Kaufmann (1962)."
+801,Mo,calc,1600.0,0.0,100.0,0.0,0.0,0.0,94.0,3.1705315137125254,2.8879171930796703,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
+464,U-Zr,calc,1500.0,60.0,0.0,0.0,40.0,0.0,43.0,3.1581773561006647,2.8755630354678097,A combined ab-initio and empirical model for thermal conductivity of concentrated metal alloys with the focus on binary uranium alloys
